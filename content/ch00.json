@@ -1,0 +1,70 @@
+{
+  "id": "ch00",
+  "number": 0,
+  "title": "Preface (1962)",
+  "sourceNote": "Paraphrased study notes on the 1962 Preface. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "How the project began",
+      "body": [
+        "The essay was first conceived about fifteen years before this preface was written. Kuhn was then a graduate student in theoretical physics, close to finishing his dissertation. A college course on physical science for non-scientists gave him his first real exposure to the history of science. To his surprise, studying out-of-date theories and practices seriously undermined some of his basic ideas about how science works and why it succeeds.",
+        "Those ideas had come partly from his scientific training and partly from an old interest in the philosophy of science. They did not fit the history he was reading. Still, they were central to many discussions of science, so their failure seemed worth pursuing. The result was a change of career: from physics to the history of science, and then, slowly, from straightforward historical problems back to the philosophical questions that had first drawn him to history."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "The book began as a surprise: studying old science broke the picture of science that Kuhn had learned as a physicist."
+        }
+      ]
+    },
+    {
+      "heading": "Freedom to explore",
+      "body": [
+        "Three years as a Junior Fellow at Harvard gave him the freedom to pursue these ideas. He read widely in the history of science, and he also explored fields that seemed unrelated but were studying problems similar to those he had found in history. Psychology of perception, the work of Piaget on how children's worlds change, Whorf on language and world view, and Quine on the analytic-synthetic distinction all shaped his thinking.",
+        "Kuhn also discovered a nearly forgotten monograph by Ludwik Fleck, published in 1935, which anticipated many of his ideas. Fleck's work, together with a remark from a fellow scholar, made him see that his ideas needed to be placed within the sociology of the scientific community. Those influences are rarely cited in the book, but he says he owes them more than he can now reconstruct."
+      ]
+    },
+    {
+      "heading": "From lectures to a full essay",
+      "body": [
+        "His first public test of the ideas was a set of lectures in 1951. In the years that followed he taught the history of science and studied many problems that had been left aside. Later, a year at the Center for Advanced Studies in the Behavioral Sciences showed him how different social scientists were from natural scientists in their disagreements. Natural scientists rarely fall into deep arguments about fundamentals, while social scientists often do. That contrast led him to the idea of paradigms: widely recognised achievements that provide, for a time, model problems and solutions to a community of practitioners.",
+        "The first version of the essay was written for a large encyclopedia of unified science. Space limits forced him to present his views in a very condensed and schematic form. He admits that the schematic presentation has drawbacks, but he argues that it may also make the shift he wants readers to make easier to absorb."
+      ]
+    },
+    {
+      "heading": "What the essay leaves out",
+      "body": [
+        "Kuhn is open about the limits of the book. He had to leave out a great deal of historical evidence, especially from the biological sciences. He also gave too little space to technology, to social and economic conditions, and to the philosophical positions that other thinkers hold on the same issues. He admits that some philosophers may feel he has missed their point, but he says the book was not written to convince them, and that doing so would have required a very different book.",
+        "He also points out that his distinction between the pre-paradigm and post-paradigm periods is too schematic. Some schools in the earlier period may be guided by something like a paradigm, and in rare cases two paradigms can coexist in the later period. External conditions, such as the calendar problem and Copernicus, can turn a small anomaly into an acute crisis. These are topics for future work."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Every book makes choices about what to leave out. Which omission in this preface would you most like to see filled, and why?"
+        }
+      ]
+    },
+    {
+      "heading": "Debts and acknowledgements",
+      "body": [
+        "The preface ends with thanks. Kuhn names the people who most influenced him and the institutions that supported him: first James Conant, then president of Harvard, who introduced him to the history of science, then Leonard Nash, who taught with him for years, and the philosopher Stanley Cavell, who understood his ideas so well that they could talk in incomplete sentences. Four others helped with the final draft: Paul Feyerabend, Ernest Nagel, H. Pierre Noyes and John Heilbron. Kuhn also thanks his parents, wife and children, who let him keep working and encouraged his commitment.",
+        "He signs off from Berkeley, California, in February 1962."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Paradigm (1962 sense)",
+      "shortDefinition": "A widely recognised scientific achievement that provides model problems and solutions to a community for a time.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Pre-paradigm period",
+      "shortDefinition": "The early stage of a field, in which several schools compete and no single achievement yet guides everyone.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "What drew you to the subject you study now, and did it ever surprise you as much as physics surprised Kuhn?"
+}
