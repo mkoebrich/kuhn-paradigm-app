@@ -1,0 +1,148 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "title": "The nature of normal science",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "A paradigm is not a template to copy",
+      "body": [
+        "In grammar, a paradigm is a table you copy. The verb 'to love' shows the pattern, and you apply it to other verbs. In science, a paradigm works differently. Scientists rarely copy a paradigm. Instead, they keep working on it, refining and extending it under new or stricter conditions.",
+        "A better comparison is a judicial decision in common law. A court ruling is not repeated word for word. It is applied, tested and refined in later cases.",
+        "A new paradigm is also very limited at the start. It succeeds because it solves a few urgent problems better than its rivals. It does not yet solve all problems, and it may not solve many at all. Most of its power lies in promises: the promise that the same approach will work on further cases."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "A paradigm starts small and promises more. Normal science is the work of keeping that promise."
+        }
+      ]
+    },
+    {
+      "heading": "Mop-up work",
+      "body": [
+        "Outsiders often do not realise how much detailed work a paradigm leaves behind. Kuhn calls this mop-up work. It fills the careers of most scientists. Its aim is to bring the paradigm and nature into closer agreement, by extending knowledge of facts the paradigm shows to be revealing, by improving the match between facts and predictions, and by further developing the paradigm itself.",
+        "This work can seem like forcing nature into a fixed box. Normal science does not usually look for surprising new phenomena. Results that do not fit the box are often ignored, and new theories by other people are often not welcome.",
+        "Kuhn admits that this looks like a weakness. The areas studied are small and the view is narrow. Yet this narrowness is what lets science go deep. By focusing on a few problems, the paradigm makes scientists investigate them in a detail they would otherwise never reach."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Is it a strength or a weakness when a field focuses so narrowly that some results are simply not noticed?"
+        }
+      ]
+    },
+    {
+      "heading": "Three kinds of normal problems",
+      "body": [
+        "To make this clearer, Kuhn sorts the problems of normal science into three groups. The groups are not always clearly separate, but they help explain the daily work of a field."
+      ]
+    },
+    {
+      "heading": "Group 1: Determining significant facts",
+      "body": [
+        "The first group collects facts that the paradigm shows to be especially revealing. Once a paradigm has made a fact important, scientists measure it more precisely and in more situations.",
+        "Examples include star positions and brightness in astronomy, the densities and compressibility of materials, wavelengths and spectral intensities in physics, and the composition, boiling points and acidity of solutions in chemistry.",
+        "Much of the literature of experimental science is devoted to such measurements. Huge instruments are built for them. Some scientists became famous not for new discoveries, but for making measurements more precise, reliable and wide-ranging."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Precise measurement of a known kind of fact can be a career in itself."
+        }
+      ]
+    },
+    {
+      "heading": "Group 2: Matching facts with theory",
+      "body": [
+        "The second group is smaller but important. It compares facts directly with the predictions of the paradigm theory.",
+        "This is often very difficult. Some theories can only be tested in a few areas. Even there, approximations and limits in the instruments mean that agreement can never be perfect. Improving the match is an ongoing challenge.",
+        "Examples are special telescopes that test a prediction about the position of stars, a machine built long after Newton to show his second law clearly, and a huge detector built to show that the neutrino exists. Each of them required great effort. And each depended on the paradigm, which defined the problem and often even the design of the apparatus."
+      ]
+    },
+    {
+      "heading": "Group 3: Articulating the theory",
+      "body": [
+        "The third group is the most important one, according to Kuhn. It tries to develop the paradigm itself. It resolves its remaining ambiguities and makes it possible to solve problems that it had only pointed to before.",
+        "In mathematical sciences, some of this work aims at fixing physical constants. Newton's theory suggested that gravity between two unit masses at unit distance is the same everywhere. But Newton did not have to measure the size of this force to solve his problems. Later scientists did, and the gravitational constant became the target of repeated and careful measurement.",
+        "Other work finds quantitative laws. Boyle's law, Coulomb's law and Joule's formula are examples. These laws were not simply collected from measurements made without any theory. Boyle's experiments only made sense once air was seen as an elastic fluid. Coulomb needed special apparatus, and that apparatus depended on an idea about how electric particles act on one another at a distance."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Many famous laws were not found by pure observation. They were found by a theory that told scientists what to measure."
+        }
+      ]
+    },
+    {
+      "heading": "Articulation in qualitative fields",
+      "body": [
+        "Articulation is also common in fields that are more qualitative. A paradigm developed for one set of phenomena can be unclear when applied to related ones. Researchers then have to choose among several ways of applying it.",
+        "The caloric theory of heat is an example. It explained heating by mixing and changing state. But heat is also released by chemical combination, by friction and by compressing a gas. Each of these cases could be explained in several ways, and many experiments were designed to decide between them.",
+        "Once one phenomenon was clearly explained, all later experiments in that area depended on the paradigm, because it defined which questions were worth asking."
+      ]
+    },
+    {
+      "heading": "Why theory and experiment cannot be separated",
+      "body": [
+        "Kuhn argues that articulation is both theoretical and experimental. To build an instrument, a scientist needs theory to decide how the instrument should work. The measurements then refine the theory.",
+        "Theory work also includes calculations that are not intrinsically valuable, such as tables of positions for astronomers or propagation curves for radio engineers. Scientists often see these as routine work. Yet the same routine work makes it possible to compare theory and experiment directly."
+      ]
+    },
+    {
+      "heading": "Reformulating a paradigm",
+      "body": [
+        "A paradigm can also be rewritten to make it clearer. After Newton, many of Europe's leading mathematicians tried to restate mechanics in a more logical and more uniform form. They wanted to show clearly what Newton's work implied and to make it easier to apply to new problems.",
+        "Reformulations like these happen in every science. Most of them change the paradigm more than the reworkings of Newton did. They are part of normal science, not a break with it."
+      ]
+    },
+    {
+      "heading": "Why applications are difficult",
+      "body": [
+        "A paradigm is often much more general than its applications. Newton's laws were powerful, yet he had only a handful of applications, and he developed few others. Even these were not very precise by today's standards.",
+        "Newton had to make approximations. He treated a pendulum bob as a point mass and ignored air resistance. He also neglected the attraction between planets when he derived Kepler's laws. As a result, the match between theory and observation was never perfect, and this left many open problems.",
+        "These open problems kept some of the best mathematicians of the eighteenth and nineteenth centuries busy. They produced much of the most brilliant work in their time. Normal science, in other words, is not a step-by-step march, but a long series of hard puzzles."
+      ]
+    },
+    {
+      "heading": "The limits of normal problems",
+      "body": [
+        "Kuhn claims that almost all the problems of normal science fall into the three groups. Extraordinary problems exist too, and they may be what makes science as a whole so valuable. But they appear only on special occasions, prepared by the progress of normal research.",
+        "Within a paradigm, work can only be done in this way. To give up the paradigm means to stop practising the science it defines. Kuhn says that such desertions do happen, and they are the turning points around which revolutions revolve."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Normal science is not a failure of imagination. It is a way of working that depends on a shared paradigm."
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Mop-up work",
+      "shortDefinition": "The detailed everyday work of refining a paradigm and bringing it closer to observation.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Determination of significant facts",
+      "shortDefinition": "Precise measurement of facts that a paradigm shows to be important.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Matching facts with theory",
+      "shortDefinition": "Testing how well a paradigm's predictions agree with nature, often with new apparatus.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Articulation",
+      "shortDefinition": "Developing and clarifying a paradigm, so that it can solve problems it only pointed to before.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "Which of the three kinds of problems does your own work or study mostly contain, and what would a paradigm shift mean for them?"
+}

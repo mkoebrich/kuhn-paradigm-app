@@ -1,0 +1,128 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "title": "The route to normal science",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "What 'normal science' means here",
+      "body": [
+        "In this chapter, normal science means research that rests firmly on one or more past scientific achievements. A scientific community accepts these achievements for a time as the foundation for its further work.",
+        "Today such achievements usually appear in textbooks, which explain the accepted theory, show many of its successful uses and compare them with model experiments. Before textbooks became common in the nineteenth century, classic works did the same job. Examples are Aristotle's Physics, Ptolemy's Almagest, Newton's Principia and Opticks, Franklin's work on electricity, Lavoisier's Chemistry and Lyell's Geology.",
+        "These classics could guide a field because they had two features. First, they were new enough to draw a lasting group of followers away from other ways of doing science. Second, they were open enough to leave many unsolved problems for the new group to work on."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "A classic achievement is a model that is new enough to win people over and open enough to keep them busy."
+        }
+      ]
+    },
+    {
+      "heading": "Paradigms: models that guide practice",
+      "body": [
+        "Kuhn calls achievements with these two features paradigms. The word is close to 'normal science'. A paradigm is more than a theory. It is a set of shared examples: laws, theories, applications and instruments that together show a community how to work.",
+        "A paradigm is often learned by doing. A student works through worked examples, and the examples teach what counts as a good problem and a good solution. A student does not learn the field mainly by memorising abstract rules.",
+        "Because scientists learn from the same models, they tend to agree about the fundamentals. This shared commitment is what makes normal research possible. Without it, every researcher would have to rebuild the field from scratch."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "When you learned a subject, did you mainly learn rules, or mainly solve model problems until the rules made sense?"
+        }
+      ]
+    },
+    {
+      "heading": "Why this stage comes late",
+      "body": [
+        "Mature sciences are, in this sense, a late achievement. Many fields ran for a long time without any shared paradigm. Kuhn describes this early stage as a time of many schools competing with each other.",
+        "Take the history of physical optics. Before Newton, there was no single generally accepted view of light. Some thinkers saw light as particles coming from bodies, others saw it as a change in the medium between object and eye, and others mixed these ideas in various ways. Each school built on a different metaphysical view and highlighted the observations that its own theory explained best.",
+        "Later, the wave theory replaced Newton's particle theory, and then came a new revolution in the twentieth century. Physics has therefore changed its paradigm more than once. This is typical of mature sciences: they move from one paradigm to another, often through revolution. The early period before the first paradigm looks different."
+      ]
+    },
+    {
+      "heading": "The example of electricity",
+      "body": [
+        "The study of electricity in the first half of the eighteenth century shows the same pattern. Experimenters such as Hauksbee, Gray, Du Fay, Nollet, Watson and Franklin all worked on electricity. Yet their theories had little more than a family resemblance.",
+        "Some groups saw attraction and friction as the basic effects. They treated repulsion as a side effect. Others gave attraction and repulsion equal weight. A third group thought of electricity as a fluid that flows through conductors. Each theory explained some effects and failed on others.",
+        "The situation changed when Franklin's theory explained almost all effects with a common approach. This gave later electricians a shared paradigm. From then on, researchers could skip basic arguments and design more precise, more detailed experiments."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "The first paradigm does not have to explain everything. It only has to explain more, and better, than its rivals."
+        }
+      ]
+    },
+    {
+      "heading": "Facts without a guide",
+      "body": [
+        "Why is early fact-gathering so messy? Without a paradigm, almost any fact can look relevant. Early researchers mostly collect what lies around them and what is easy to observe.",
+        "Early collections of facts, often called natural histories, are full of information but hard to use. They mix important observations with details that later prove useless or misleading. For example, many early accounts of electricity do not mention that a light object attracted to a rubbed glass rod can bounce off again. This effect looked mechanical, not electrical, and was therefore ignored.",
+        "Technology sometimes helps. Crafts like medicine, calendar making and metallurgy supply facts that nobody would have found by casual observation. Still, only now and then do facts collected without guidance speak clearly enough to produce a first paradigm."
+      ]
+    },
+    {
+      "heading": "Schools and the search for a common ground",
+      "body": [
+        "Early on, different researchers facing the same range of phenomena describe and explain them differently. This is normal, because observation alone cannot decide which facts matter. Some implicit body of beliefs must guide selection, evaluation and criticism.",
+        "What is surprising is that these early differences tend to disappear later. In most mature fields, one school eventually wins and the others fade away. Often the winner first highlighted a part of the messy fact pool that its own beliefs made especially important.",
+        "Once a paradigm is accepted, the field becomes more rigid. Researchers stop justifying the basics in every paper. Instead, they build on a shared textbook foundation."
+      ]
+    },
+    {
+      "heading": "How the community changes",
+      "body": [
+        "A paradigm also changes who belongs to the group. Scientists who cling to older views are often left out. Those who cannot fit their work into the new framework either work in isolation or join another group. Kuhn notes that many special sciences grew out of older areas of philosophy in this way.",
+        "The way scientists communicate also changes. Before a paradigm, books often reached a broad public and were part of professional life. After a paradigm, researchers mainly write short articles for colleagues who already share the same background. A layperson can no longer follow the field simply by reading the original reports.",
+        "This narrowing of audience is part of the process by which a field becomes a mature science. Kuhn points out that the cost of this gap is rarely discussed, even though it is closely tied to how science moves forward."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Where in your own life do you see a shared language that makes outsiders feel lost?"
+        }
+      ]
+    },
+    {
+      "heading": "A single test for maturity",
+      "body": [
+        "Kuhn argues that the clearest sign that a field has become a science is that its researchers can take the foundations for granted. Once they can do that, they can push on to harder problems and report results to each other rather than to the general public.",
+        "Electricity reached this point between about 1740 and 1780. Afterwards, researchers focused on more concrete and more difficult problems. Few other criteria show so clearly that a field has become a science."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "A mature science is one where its people no longer have to argue about the basics before they can start working."
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Achievement (scientific)",
+      "shortDefinition": "A piece of research that is new enough to attract followers and open enough to leave problems to solve.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Paradigm",
+      "shortDefinition": "A shared set of model examples that shows a community how to practise its research.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Pre-paradigm period",
+      "shortDefinition": "The early phase of a field with several competing schools and no shared paradigm.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Natural history",
+      "shortDefinition": "Early collections of observations, rich in facts but without a guiding theory.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "Pick one field you know well. When did its basics stop being argued about, and what made that possible?"
+}

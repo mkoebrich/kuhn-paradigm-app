@@ -1,0 +1,162 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "title": "Why look at history?",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "The textbook picture of science",
+      "body": [
+        "Most people picture science as a steady building process. Each discovery adds one more brick: a fact here, a law there, a theory that ties them together. History, in this picture, is simply a list of who added which brick and when.",
+        "Kuhn asks where this picture comes from. Mostly it comes from classic works and, more recently, from textbooks. Each new generation of scientists learns its trade from these books, and textbooks have a clear job: to teach and to persuade. They present the current view as obviously correct and quietly skip the dead ends.",
+        "So the picture we get from textbooks is shaped by the purpose of the books, not by how research really happened. Kuhn compares it to a tourist brochure: useful for a first glance, but a poor guide to the real country."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Textbooks show the finished result. They rarely show the messy path that led there."
+        }
+      ]
+    },
+    {
+      "heading": "Why the 'accumulation' story breaks down",
+      "body": [
+        "When historians try to follow the story of science closely, the simple model starts to fail. They ask questions like: When was oxygen discovered? Who first came up with energy conservation? These questions sound simple, but the more research is done, the harder they become to answer.",
+        "Kuhn suggests that these are perhaps the wrong questions. Science may not develop mainly through individual discoveries that pile up. Instead, the story may be about shifts in how people see the world.",
+        "Look at older theories such as Aristotelian dynamics, phlogiston chemistry or the caloric theory of heat. Their supporters were not foolish. By their own standards they were doing science. So we cannot call these theories 'myths' while calling our own theories 'science'. Both kinds of belief were held for similar reasons, using similar methods.",
+        "That leaves the historian with a choice. Either the old theories were science too, which means science once held beliefs that are very different from ours, or they were not science at all. Kuhn chooses the first option, and this choice changes the whole picture."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "If an old theory was reasonable for its time, what makes today's theory better, and better by whose standard?"
+        }
+      ]
+    },
+    {
+      "heading": "A new way to read history",
+      "body": [
+        "Historians of science have slowly started to ask different questions. Instead of asking what past scientists contributed to our present knowledge, they ask what past scientists were actually trying to do in their own time.",
+        "A good example is a study of Galileo. The usual approach asks how far Galileo's views match modern physics. The new approach asks how his views related to those of his teachers, his contemporaries and the people who came right after him. It also asks what made those views coherent and convincing within their own world.",
+        "From this perspective, science looks less like one straight road and more like a set of traditions, each with its own logic. Kuhn wants to make the implications of this new history explicit, because they change how we think about science itself."
+      ]
+    },
+    {
+      "heading": "Method alone does not decide the answer",
+      "body": [
+        "Imagine a person who knows exactly what it means to do science, with careful observation, logic and testing, but who has never studied electricity or chemistry. Such a person could still reach several different conclusions about these fields, all of them legitimate in method.",
+        "Which conclusion they actually reach depends on other things: what they already believe about the stars or about matter, which experiment they choose first, and which results strike them as important. Their background, their accidents of research and their personal style all shape the result.",
+        "This matters because it shows that method cannot be the only thing that guides science. Observation and experiment do limit what counts as acceptable, but they cannot fully decide which beliefs a group adopts."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Method narrows the options. It does not choose one option by itself."
+        }
+      ]
+    },
+    {
+      "heading": "Rival schools and different worlds",
+      "body": [
+        "In the early stages of many sciences, several schools compete. Each one sees the world in a slightly different way and practises its science differently. They are not simply right or wrong in degrees. They are different ways of seeing.",
+        "Kuhn later calls these differences incommensurable. In plain words: the rivals do not share one common yardstick on which they could be measured against each other. They disagree about which questions are worth asking and what counts as a good answer.",
+        "This is one reason why early debates in a field can go on for a long time without a clear winner."
+      ],
+      "callouts": [
+        {
+          "type": "word to know",
+          "text": "Incommensurable: two views with no shared standard to compare them directly."
+        }
+      ]
+    },
+    {
+      "heading": "Normal science: the everyday work",
+      "body": [
+        "Most of the time, scientists work inside a shared framework. They take for granted what the world is made of, how it behaves and which methods are acceptable. Kuhn calls this everyday work normal science.",
+        "Normal science is not boring. It is intense and skilled work, but it aims at solving problems within the framework, not at questioning the framework itself. The framework is useful because it focuses effort. Scientists do not need to justify every basic assumption again and again.",
+        "Normal science also tends to hide novelties. Results that do not fit the framework are often ignored, doubted or explained away. Still, as long as the framework works well enough, this focus is what makes science so productive."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Normal science is a community agreeing on what the world is like, and then working hard inside that agreement."
+        }
+      ]
+    },
+    {
+      "heading": "Anomalies and revolutions",
+      "body": [
+        "Sometimes a problem refuses to be solved, even by the most capable people in the field. Sometimes an instrument does not behave as expected. These are anomalies: results that clash with what the framework predicts.",
+        "Normal science can handle some anomalies for a long time. But when they pile up and cannot be avoided, the community may enter a crisis. If the crisis is resolved by a new set of basic commitments, the field has gone through a scientific revolution.",
+        "Kuhn sees revolutions as the counterpart to normal science. Normal science keeps the tradition going. Revolutions break the tradition and replace it with a new one."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Normal science builds inside a framework. A revolution replaces the framework."
+        }
+      ]
+    },
+    {
+      "heading": "What a revolution changes",
+      "body": [
+        "Famous examples are Copernicus, Newton, Lavoisier and Einstein. In each case, a well-established theory was rejected in favour of an incompatible one.",
+        "Kuhn argues that a revolution changes more than theories. It changes which problems are considered worthwhile, what counts as a good solution and how scientists imagine the world. In this sense, a revolution transforms the way scientists see the world they study.",
+        "Kuhn also argues that revolutions are not only big events in the history of physics. Smaller changes, such as discovering oxygen or X-rays, can have a similar effect, because they change the entities a scientist believes exist and the way experiments are read."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Which everyday tools or facts from your own field would look strange to a scientist from 150 years ago?"
+        }
+      ]
+    },
+    {
+      "heading": "The roadmap of the book",
+      "body": [
+        "Kuhn's essay has thirteen sections. The first half explains the everyday work of normal science and how it leads to anomalies. The second half looks at revolutions: how they happen, why they are hard to see, how the old and new camps fight and what they mean for progress.",
+        "This chapter is the map. The rest of the book fills in the details, one piece at a time."
+      ]
+    },
+    {
+      "heading": "Why history matters here",
+      "body": [
+        "History is often seen as a purely descriptive discipline. Kuhn's ideas, however, are interpretive and sometimes normative. They make claims about how scientists behave and what they should be doing. That is why the case studies matter so much: they test the ideas against real episodes.",
+        "The main message of this chapter is this: if we treat the history of science as evidence about how science really works, our image of science changes. Science looks less like a finished building and more like a living, sometimes turbulent, human activity."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Textbook image of science",
+      "shortDefinition": "The view that science grows steadily by adding facts and theories, as presented in textbooks.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Normal science",
+      "shortDefinition": "Everyday research that works inside a shared framework and solves problems within it.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Anomaly",
+      "shortDefinition": "A result or problem that does not fit what the shared framework predicts.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Scientific revolution",
+      "shortDefinition": "A break in which a field gives up one framework and adopts an incompatible one.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Incommensurability",
+      "shortDefinition": "Rival views that lack a common standard for direct comparison.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "Think of one 'fact' you learned at school. How would you check whether it was once a live debate?"
+}
