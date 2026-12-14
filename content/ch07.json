@@ -1,0 +1,130 @@
+{
+  "id": "ch07",
+  "number": 7,
+  "title": "Crisis and the emergence of new theories",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "From discoveries to new theories",
+      "body": [
+        "The discoveries in the previous chapter were all linked to paradigm change. Each one gave scientists a wider reach or greater precision, but only by discarding some old beliefs and procedures and replacing them with new ones.",
+        "Discoveries are not the only source of such changes. This chapter looks at a different and usually larger kind of shift: the one caused by the invention of new theories.",
+        "In science, fact and theory, discovery and invention, are not sharply separated. So this chapter will overlap with the last one, and it will also extend what we mean by discovery."
+      ]
+    },
+    {
+      "heading": "Awareness of failure comes first",
+      "body": [
+        "If awareness of anomaly helps create new phenomena, it should not surprise us that a deeper awareness must come before any acceptable change of theory. The historical evidence for this is strong.",
+        "Ptolemaic astronomy was already a scandal before Copernicus. Galileo's work on motion grew out of difficulties that critics had found in Aristotle's theory. Newton's theory of light arose because none of the existing theories could account for the length of the spectrum. The wave theory that replaced Newton's was announced while people were increasingly worried about anomalies in the way diffraction and polarisation fitted Newton's theory.",
+        "Thermodynamics was born from a collision between two existing theories. Quantum mechanics grew out of a range of problems concerning black-body radiation, specific heats and the photoelectric effect. In most of these cases, the awareness of anomaly had lasted so long that the fields could be described as being in a crisis.",
+        "So the emergence of new theories is usually preceded by a period of clear professional insecurity. That insecurity grows from the repeated failure of normal science to solve its puzzles. The failure of existing rules is the start of the search for new ones."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "New theories usually appear after normal science has repeatedly failed, not before."
+        }
+      ]
+    },
+    {
+      "heading": "Example 1: Copernicus and the failing astronomy",
+      "body": [
+        "Ptolemaic astronomy was very successful in its day. It predicted the changing positions of stars and planets better than any earlier system. For stars, it is still used today as an engineering approximation.",
+        "But perfect success is never possible for a scientific theory. Ptolemy's predictions never quite matched the best observations, in planetary positions or in the precession of the equinoxes. Correcting these small discrepancies was itself a main task of normal astronomy for centuries.",
+        "Astronomers could always fix a discrepancy by adding a new adjustment to Ptolemy's system of nested circles. But over time, complexity grew much faster than accuracy. A correction in one place often created a new problem somewhere else.",
+        "Many scholars noticed this. Some called the system cumbersome. Copernicus himself wrote that the tradition he had inherited had produced little more than a monster. The breakdown was technical, and it was the core of the crisis. Other factors, such as the pressure to reform the calendar, made the problem of precession more urgent, but the failure itself was internal."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "When a system keeps needing a new fix for every new problem, when does it stop being a solution?"
+        }
+      ]
+    },
+    {
+      "heading": "Example 2: Chemistry and the weight of gases",
+      "body": [
+        "The second example is the crisis in chemistry that came before Lavoisier's oxygen theory. Two developments were central: the rise of pneumatic chemistry and the question of weight.",
+        "Pneumatic chemistry began with the air pump. Chemists slowly realised that air is an active ingredient in chemical reactions. But they kept believing that air was the only kind of gas. Only in 1756 did Joseph Black show that fixed air, now known as carbon dioxide, could be distinguished from ordinary air.",
+        "After that, chemists such as Cavendish, Priestley and Scheele developed many new techniques for telling one gas from another. All of them believed in phlogiston theory and used it to design and interpret experiments. The results were so varied that the theory could cope with laboratory practice less and less. Eventually, there were almost as many versions of phlogiston theory as there were pneumatic chemists. Proliferating versions of a theory are a typical symptom of crisis.",
+        "The second problem concerned weight. Many bodies gain weight when they are burned or roasted. Some researchers had concluded that such bodies take in something from the air. Most chemists did not accept that, because weight was not always seen as the measure of matter, and most bodies, like wood, lose weight when roasted.",
+        "During the eighteenth century, these answers became harder to defend. The balance was used more and more, and gas collection showed many more cases of weight gain. Newton's gravitational theory also made people insist that weight gain must mean more matter. Phlogiston theory could be adjusted to fit, but only through more and more special studies. By the time Lavoisier began his experiments, the old theory was still used as a working tool, but it had lost its unique standing."
+      ]
+    },
+    {
+      "heading": "Example 3: Physics before relativity",
+      "body": [
+        "The third example is the late nineteenth-century crisis in physics, which prepared the way for relativity.",
+        "Its roots go back to the seventeenth century. Leibniz criticised Newton's view of absolute space. Critics came close to showing that absolute positions and absolute motion played no real role in Newton's system, but their arguments were mainly logical. They did not connect them to real problems in applying Newton's theory. So their views faded away, and they returned only in the late nineteenth century, when the situation was different.",
+        "The problems that eventually connected to relativity became urgent after the wave theory of light was accepted. If light is a wave in a mechanical ether governed by Newton's laws, then observations of the stars and experiments on the earth should be able to detect motion through the ether. Only observations of aberration seemed accurate enough, and a lot of special equipment was built to detect the ether drift. None of it found a clear drift, so the problem moved from experimenters to theorists.",
+        "Theorists then developed many versions of ether theory to explain the failure, each assuming that moving bodies drag some ether along with them. These versions explained the negative results, including the famous experiment of Michelson and Morley. The conflict was only between different versions of the theory, so it did not become acute while experimental techniques remained limited.",
+        "The situation changed when Maxwell's electromagnetic theory was gradually accepted in the last decades of the century. Maxwell himself was a Newtonian who thought of light as the displacement of particles in a mechanical ether. Turning his theory into a Newtonian mechanical picture proved extremely difficult. The electromagnetic theory had come from the Newtonian paradigm, yet it created a crisis for that paradigm. Its discussion of moving bodies did not mention ether drag, and that made many older observations look anomalous.",
+        "From 1890 onwards, experimenters and theorists tried again and again to detect motion through the ether and to include ether drag in Maxwell's theory. The experiments failed. The theories produced promising starts, such as those of Lorentz and Fitzgerald, but they also created new puzzles and more and more competing theories. That proliferation is exactly the familiar sign of crisis. Against this background, Einstein published his special theory of relativity in 1905."
+      ]
+    },
+    {
+      "heading": "What the three examples have in common",
+      "body": [
+        "In each case, a new theory appeared only after a clear failure of normal problem-solving. Except for Copernicus, where factors outside science also mattered, the breakdown and the growing number of theories came no more than a decade or two before the new theory appeared. The new theory looks like a direct answer to the crisis.",
+        "The failing problems also belonged to kinds that had long been recognised. Earlier normal science had given every reason to think they were solved, or almost solved. That is why the sense of failure could be so sharp when it finally came. A failure with a new kind of problem may be disappointing, but it is rarely surprising.",
+        "Finally, the solution in each case had been partly anticipated during a period without crisis, and in those calm times the anticipation had been ignored."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "The solution to a crisis is often hinted at long before the crisis arrives, and then ignored."
+        }
+      ]
+    },
+    {
+      "heading": "Why anticipations get ignored",
+      "body": [
+        "The fullest anticipation is also the most famous one. Aristarchus of Samos suggested a sun-centred system in the third century BC. People often say that if Greek science had been less dogmatic, astronomy might have started down the heliocentric path eighteen centuries earlier. But that ignores history. When Aristarchus proposed his idea, the geocentric system was far more reasonable, and no obvious reason existed to take his idea seriously.",
+        "Copernicus, in contrast, worked in a time when the old system had clearly failed. The crisis was one reason why astronomers were ready to consider his proposal. Ptolemaic astronomy had failed to solve its problems, and the time had come to give a competitor a chance.",
+        "Something similar explains why other ideas failed to get a hearing. Theories of combustion by absorption from the atmosphere, developed in the seventeenth century, did not connect with any recognised trouble spot in normal practice, so they were not taken up. Newton's relativistic critics were ignored in the eighteenth and nineteenth centuries for a similar reason. Their views did not touch any open problem that scientists were working on."
+      ]
+    },
+    {
+      "heading": "Why normal science resists change",
+      "body": [
+        "Philosophers have shown that more than one theory can always be fitted to the same data. In the early stages of a new paradigm, it is not even very hard to invent alternatives.",
+        "Yet scientists rarely invent alternatives, except in pre-paradigm periods and on special occasions. While the tools of a paradigm keep solving the problems it defines, science moves fastest when it uses those tools with confidence. Changing tools is an extravagance, reserved for an occasion that demands it.",
+        "The meaning of a crisis is simply this: it tells the community that the time for changing tools has come."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Is it wise to keep a tool that mostly works, even when you suspect a better one exists?"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Crisis",
+      "shortDefinition": "A period in which the failure of normal problem-solving makes a field ready to change its theory.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Proliferation of theories",
+      "shortDefinition": "The growing number of competing versions of one theory, a typical sign of a crisis.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Anticipation",
+      "shortDefinition": "An idea that is proposed before its time and ignored until a crisis makes it relevant.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Retooling",
+      "shortDefinition": "Changing the basic tools of a field, which science does only when a crisis demands it.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "Think of a tool you still use mainly from habit. What would have to fail before you changed it?"
+}

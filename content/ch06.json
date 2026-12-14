@@ -1,0 +1,147 @@
+{
+  "id": "ch06",
+  "number": 6,
+  "title": "Anomaly and the emergence of discoveries",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "Normal science usually finds no surprises",
+      "body": [
+        "Normal science is cumulative and successful. It steadily extends the scope and precision of knowledge, and in this respect it matches the common picture of scientific work very well.",
+        "Yet one familiar product is missing. Normal science does not aim at new facts or new theories, and when it succeeds, it finds none. Still, new and unexpected phenomena keep turning up, and radical new theories keep being invented. Kuhn asks how this fits together.",
+        "His answer: research under a paradigm is a particularly effective way of producing surprises. Fundamental novelties are created inadvertently, by playing a game under one set of rules. Once they are absorbed, they require a new set of rules to be worked out. After that, the field is never quite the same again."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Normal science does not look for novelty, but it produces novelty as a side effect."
+        }
+      ]
+    },
+    {
+      "heading": "Discovery is a process, not a moment",
+      "body": [
+        "Kuhn studies discoveries as extended episodes with a repeating structure. They start when scientists become aware of an anomaly, that is, when nature seems to violate the expectations that the paradigm creates. Then comes a period of exploring the anomaly. The discovery is complete only when the paradigm has been adjusted so that the anomaly has become expected.",
+        "Until this adjustment is done, the new fact is not really a scientific fact yet. The scientist has to learn to see nature in a different way.",
+        "Discovery therefore involves both seeing that something is there and understanding what it is. These two things cannot be separated in the moment. That is why discovery takes time."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Think of a moment when you noticed something was wrong before you knew what was wrong. What happened next?"
+        }
+      ]
+    },
+    {
+      "heading": "Example 1: Oxygen",
+      "body": [
+        "Oxygen is the classic case. At least three men could claim its discovery, and several other chemists had probably produced it without recognising it in the early 1770s. Progress in pneumatic chemistry had prepared the way thoroughly.",
+        "Each of the claimants saw a different gas, and each identified it in a different way. One thought he had produced a gas he already knew. Another saw a gas that was ordinary air with less phlogiston than usual. A third, Lavoisier, took the gas to be a distinct chemical species, one of the two main components of the atmosphere.",
+        "The question 'Who discovered oxygen, and when?' turns out to have no clean answer. Priestley's sample was impure. His interpretation was tied to phlogiston theory. Lavoisier's own early interpretation was tied to another idea, a 'principle of acidity' that was not dropped until long after 1777. Oxygen became an ordinary chemical substance only later.",
+        "The lesson is that discovering 'that' something exists and 'what' it is happen together. Dating the discovery precisely is therefore almost always arbitrary."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Discovery means recognising that something exists and what it is, and these two steps cannot be cleanly separated."
+        }
+      ]
+    },
+    {
+      "heading": "Oxygen and the change of paradigm",
+      "body": [
+        "The discovery of oxygen was closely tied to a change of paradigm in chemistry. Lavoisier's most important work was not the bare identification of a gas. It was a new theory of combustion, and that theory was the keystone for a huge reform of chemistry.",
+        "Lavoisier had already concluded before his experiments on the gas that something was wrong with phlogiston theory and that burning bodies took something out of the air. The oxygen work gave this earlier doubt shape and form. It told him what was missing from the old theory.",
+        "Priestley never made this shift. Even though he had the gas in his hands, he could not see what it was, because he did not share the new framework. Kuhn suggests that this is the main reason why Priestley never accepted the new interpretation."
+      ]
+    },
+    {
+      "heading": "Example 2: X-rays by accident",
+      "body": [
+        "X-rays are a different kind of discovery, one that comes from an accident. The physicist Roentgen was studying cathode rays when he noticed that a screen at some distance from his shielded apparatus glowed while the discharge was running.",
+        "The next seven weeks were intense. Roentgen worked almost without leaving the lab, showing that the glow came in straight lines, that the rays cast shadows, and that they could not be deflected by a magnet. Before announcing his result, he was convinced that the effect was caused by something similar to light, not by cathode rays.",
+        "There are parallels with oxygen. Before the discovery, the experiments produced results the paradigm did not predict. And in both cases, noticing that something had gone wrong was only the beginning. Neither oxygen nor X-rays emerged without further experiments and interpretation."
+      ]
+    },
+    {
+      "heading": "Why X-rays shocked people",
+      "body": [
+        "X-rays did not overturn a major theory in the way oxygen did. Existing theory did not forbid them, and the new rays could be accepted as one more form of radiation. In that sense, the discovery could have been received like the finding of another chemical element.",
+        "Instead it caused shock. Some people dismissed the reports, and others were clearly unsettled by them. The reason lies in expectations built into the design of established laboratory procedures. Many cathode-ray devices were in use by the 1890s. If Roentgen's apparatus produced X-rays, other experimenters might have been producing them for years without knowing it, and some past results might need to be explained differently.",
+        "So the discovery opened a new field, but it also changed existing fields and removed the status of some old instruments as reliable tools."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Even a discovery that does not overturn a theory can unsettle the instruments and routines that a field depends on."
+        }
+      ]
+    },
+    {
+      "heading": "Instruments carry expectations",
+      "body": [
+        "Every decision to use an instrument in a certain way carries an assumption about what situations will occur. These assumptions can be instrumental or theoretical, and they often decide what scientists see.",
+        "In the oxygen case, both Priestley and Lavoisier used a standard test for the quality of air. The test came from long experience, and it predicted a certain result for ordinary air. When they got a result close to what the test predicted, they concluded they had the familiar gas. Only much later did Priestley change the procedure, and then he found almost no residue. His commitment to the old procedure had also been a commitment to the assumption that no gas of this kind existed.",
+        "Uranium fission was slow to be recognised for a similar reason. Those who bombarded uranium looked mainly for elements from the upper end of the periodic table and used chemical tests aimed at them.",
+        "Should science therefore drop standard tests? Kuhn says no. Such a method would be impossible to practise. The point is that expectations are necessary and useful, and they also create blind spots."
+      ]
+    },
+    {
+      "heading": "Example 3: The Leyden jar",
+      "body": [
+        "The Leyden jar is an example of a theory-guided discovery. The theory that electricity is a fluid led several researchers to try to bottle it. They held a water-filled glass vial in their hands and touched it to a conductor connected to an electrostatic generator. Those who touched the apparatus received severe shocks.",
+        "The first attempts did not produce a working device. The jar only worked because of details that had to be learned, such as an outer conducting coating and the idea that the fluid is not really stored in the glass. These details emerged slowly, through several other anomalous effects. Many of these experiments were carried out by Franklin, and they forced a major revision of the fluid theory. That revision gave electricity its first full paradigm.",
+        "Discoveries predicted by theory usually belong to normal science. But not every theory is a paradigm. Before a paradigm exists, many speculative theories compete, and they can point the way to discoveries that do not fully match what the hypothesis expected."
+      ]
+    },
+    {
+      "heading": "Why perception is built to resist novelty",
+      "body": [
+        "Kuhn shows that the same pattern appears in psychology. In a well-known experiment, subjects were shown playing cards for very short times. Some of the cards were altered, for example a red six of spades or a black four of hearts. Most subjects quickly recognised the normal cards and, at first, also named the altered ones as normal, forcing them into familiar categories.",
+        "With longer exposure, subjects began to hesitate and noticed that something was wrong. Eventually most of them identified the altered cards correctly. But some subjects were never able to adjust their categories, even after much longer exposure, and some became distressed.",
+        "Kuhn suggests that scientific discovery works in a similar way. Novelty appears only with difficulty, against a background set by expectation. First the anomaly is ignored or explained away. Then awareness of something wrong grows, and finally the categories shift until the anomaly becomes expected."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "When have you insisted on a familiar explanation, even when the facts were pointing to something else?"
+        }
+      ]
+    },
+    {
+      "heading": "Why normal science is effective anyway",
+      "body": [
+        "Normal science is strongly focused on expected results, and at first it tends to suppress surprises. Yet it still causes them. The answer is that the paradigm is very detailed. It provides a precise background against which anomalies can be seen.",
+        "Professionalisation has costs, of course. Research becomes more specialised, more instruments are built for specific purposes, the vocabulary grows, and the community becomes more resistant to change. But in the areas the paradigm points to, normal science achieves a level of detail that could not be reached otherwise.",
+        "Resistance to change also has a function. By making the paradigm hard to give up, it ensures that anomalies are not dismissed too quickly, and that they eventually penetrate existing knowledge deeply. This is why important novelties often appear in several laboratories at about the same time. That is a sign of how traditional and how well prepared normal science is."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Discovery as process",
+      "shortDefinition": "Discovery unfolds in stages: awareness of anomaly, exploration, then adjustment until the anomaly is expected.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Anomaly",
+      "shortDefinition": "A result that violates the expectations created by the current paradigm.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Instrumental expectation",
+      "shortDefinition": "An assumption built into a standard test or device about what situations will occur.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Theory-induced discovery",
+      "shortDefinition": "A discovery that a theory predicts, which can still reveal a new kind of fact.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "Which expectation in your own work or studies is so built in that you would only notice it if something went wrong?"
+}

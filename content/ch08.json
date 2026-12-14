@@ -1,0 +1,165 @@
+{
+  "id": "ch08",
+  "number": 8,
+  "title": "How scientists respond to crisis",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "Scientists do not give up at the first anomaly",
+      "body": [
+        "Assume that crises are needed before new theories can emerge. How do scientists respond when a crisis arrives?",
+        "A first answer is simple: they do not drop their paradigm the moment it runs into trouble. Even severe and long-lasting anomalies rarely make them abandon it at once. They may start to lose faith and consider alternatives, but they usually keep working inside the paradigm that led them into the crisis.",
+        "The historical record backs this up. Kuhn points out that a theory is usually declared invalid only when a clear alternative is available to take its place. Real science does not follow the textbook picture of a theory being refuted by one clear experiment and then discarded. Rejecting a theory always involves comparing both the old and the new theory with nature, and with each other."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "A theory is rarely dropped because of an anomaly alone. It is dropped when a better candidate is ready."
+        }
+      ]
+    },
+    {
+      "heading": "Why a paradigm cannot be rejected without a replacement",
+      "body": [
+        "Rejecting a paradigm without offering another one means rejecting science itself. There is no research without some paradigm to view nature through. A scientist who rejects his paradigm without a new one is not criticising the tool, but himself. His colleagues will see him as someone blaming his tools.",
+        "The same point holds the other way round. Normal science does not avoid counter-instances. The puzzles that normal science solves exist only because no paradigm solves all of its problems. Problems that seemed solved, such as those of geometric optics, quickly stopped producing research and became tools for engineering.",
+        "What a scientist sees as a puzzle can, from another viewpoint, be seen as a counter-instance. Copernicus saw as counter-instances what most of Ptolemy's successors saw as puzzles. Lavoisier saw as a counter-instance what Priestley had seen as a solved puzzle. Einstein saw as counter-instances problems that Lorentz and Fitzgerald had treated as puzzles."
+      ]
+    },
+    {
+      "heading": "Why normal science looks like testing",
+      "body": [
+        "Why does science look so much like a series of tests in which theory is checked against fact? Kuhn gives two reasons.",
+        "First, normal science does try to bring theory and fact closer together. That activity looks like testing, or like a search for confirmation or falsification. But in practice, the scientist is trying to solve a puzzle whose existence assumes that the paradigm is valid. If he fails, he is judged as a scientist, not the theory.",
+        "Second, science teaching often mixes theory with examples of its successful applications. A student reading a textbook can easily take those applications as evidence for the theory. But students mostly accept theories on the authority of their teachers and texts, not because they have checked the evidence. The applications in a textbook are there to teach the paradigm, not to argue for it. If they were presented as evidence, the lack of alternative interpretations in the book would look like extreme bias."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Where have you learned a theory from examples, without being shown the evidence for it?"
+        }
+      ]
+    },
+    {
+      "heading": "Small anomalies usually wait",
+      "body": [
+        "Not every discrepancy leads to a deep response. There are always some discrepancies between theory and nature. Most of them are eventually solved by normal practice, and scientists are often willing to wait, especially when there are many other problems in the same field.",
+        "For example, after Newton's first calculation, the predicted motion of the moon's closest point to the earth was only half of what was observed. Some proposed changing Newton's inverse square law, but nobody took these proposals seriously. Clairaut showed in 1750 that the error lay in the mathematics, and Newton's theory could stand.",
+        "Some long-known anomalies also did not cause a crisis. Nobody questioned Newtonian theory because of discrepancies with the speed of sound or the motion of Mercury. The first was resolved by experiments on heat that were made for a different purpose. The second disappeared with the general theory of relativity, which was not created to solve it. These anomalies were recognised, but they did not feel fundamental enough to trigger a crisis."
+      ]
+    },
+    {
+      "heading": "When an anomaly becomes a crisis",
+      "body": [
+        "If an anomaly is to trigger a crisis, it usually has to be more than just an anomaly. Every paradigm has some difficulties, and most of them get fixed in time. A scientist who stopped to examine every anomaly would get little work done.",
+        "What makes an anomaly worth serious attention is hard to state in general terms. Some anomalies challenge fundamental generalisations of the paradigm, like the problem of ether drag did for Maxwell's theory. Others, like the calendar problem in the Copernican revolution, matter because they affect practical applications. Still others become pressing because normal research has made them clearer, as the problem of weight had in eighteenth-century chemistry. Often several of these causes combine. The sheer length of time spent on a problem can also turn an irritation into a crisis.",
+        "Once an anomaly becomes more than another puzzle, the transition to crisis has begun. More and more of the field's leading figures devote attention to it."
+      ]
+    },
+    {
+      "heading": "Rules blur and the field splits",
+      "body": [
+        "If a crisis continues, the problem may come to be seen as the central subject of the discipline. The field then looks different, partly because scientists are focused on one problem, and partly because the partial solutions they try diverge from each other.",
+        "Early attacks usually follow the paradigm closely. But as the resistance continues, more and more attacks involve small or large changes to the paradigm. Each one is partly successful but none is good enough to be accepted by the whole group. This proliferation of divergent articulations, often called ad hoc adjustments, makes the rules of normal science blurred. Even formerly standard solutions of solved problems are questioned.",
+        "Scientists often recognise this state themselves. Copernicus complained that astronomers were so inconsistent that they could not even explain the constant length of the year. Einstein wrote that it was as if the ground had been pulled from under one, with no firm foundation left to build on. Shortly before Heisenberg's paper on matrix mechanics, Wolfgang Pauli wrote to a friend that physics was terribly confused. A few months later, he wrote that Heisenberg's approach gave him hope again."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "In a crisis, the rules of normal science get blurry, and experts stop agreeing about what the paradigm really says."
+        }
+      ]
+    },
+    {
+      "heading": "Three ways a crisis can end",
+      "body": [
+        "All crises begin with the blurring of a paradigm and the loosening of the rules for normal research. This resembles the pre-paradigm period, except that now the disagreement is smaller and more clearly defined.",
+        "Crises can end in three ways. Sometimes normal science eventually solves the problem, despite the despair of those who saw it as the end of the paradigm. Sometimes the problem resists even radical new approaches. Then scientists may decide that no solution is possible with the current tools, label the problem, and leave it to a future generation with better methods. Or, and this is the case Kuhn cares about most, a crisis ends with the emergence of a new candidate for a paradigm and a battle over its acceptance."
+      ]
+    },
+    {
+      "heading": "Retooling the field",
+      "body": [
+        "The move from an old paradigm to a new one is not a cumulative process of adding to the old. It is a rebuilding of the field from new foundations. That change alters some of the field's most basic theoretical ideas, as well as many of its methods and applications.",
+        "During the transition, the old and the new paradigm can solve some of the same problems. But they will differ in how they solve them. Once the transition is complete, the profession sees its field, its methods and its goals differently.",
+        "A historian once described this as picking up the other end of the stick: the same data, but arranged in a new system of relations through a new framework. Others compare it to the famous shifting picture, in which a drawing first seen as a bird suddenly becomes an antelope. The comparison is useful, but scientists do not see one thing as another in quite this way. They just see it."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Can you remember a moment when a familiar fact suddenly looked completely different? What changed: the facts or the way you arranged them?"
+        }
+      ]
+    },
+    {
+      "heading": "Crises can start in the dark",
+      "body": [
+        "Sometimes a new paradigm appears, at least in outline, before a crisis has developed or been recognised. Lavoisier's work is one example. He deposited a sealed note with the French Academy shortly after the first thorough study of weight relations, and before the full extent of the crisis in pneumatic chemistry was visible. Thomas Young's early accounts of the wave theory of light appeared at an early stage of a crisis in optics that grew into an international scandal within a decade.",
+        "In cases like these, a small breakdown of the paradigm and the first blurring of its rules were enough to give someone a new way of looking at the field. What happened between the first sense of trouble and the recognition of a possible alternative was largely unconscious."
+      ]
+    },
+    {
+      "heading": "Extraordinary research",
+      "body": [
+        "In other cases, such as Copernicus, Einstein and contemporary nuclear theory, a long time passes between the first awareness of breakdown and the new paradigm. Then the historian can see what extraordinary research looks like.",
+        "Faced with a basic anomaly, scientists first try to isolate it more precisely and give it structure. They push the rules of normal science harder than ever, to see exactly where they can and cannot work. At the same time, they try to make the breakdown more striking. The search can look almost random. Scientists try experiments just to see what happens, looking for an effect whose nature they cannot yet guess. Since every experiment needs some theory, they also keep generating speculative theories. If one works, it may show the way to a new paradigm. If not, it can be dropped with relative ease.",
+        "Kepler's long struggle with the motion of Mars and Priestley's response to the many new gases are classic examples of this kind of random research. Modern particle physics shows it too. Many of its large experiments try to locate and define a diffuse set of anomalies, and they would hardly have been justified without a sense of crisis."
+      ]
+    },
+    {
+      "heading": "Philosophy in times of crisis",
+      "body": [
+        "Crises often bring philosophical debate with them. Normal science usually keeps philosophy at arm's length, and for good reasons. As long as the paradigm can be used as a model, the rules do not need to be stated explicitly. But the search for assumptions, even for ones that may not exist, can weaken the grip of a tradition and suggest the basis for a new one.",
+        "This may explain why the emergence of Newtonian physics in the seventeenth century, and of relativity and quantum mechanics in the twentieth, were each accompanied by philosophical analysis of the research tradition. It also explains why thought experiments, which play a large role in the work of Galileo, Einstein and Bohr, are so effective. They expose the old paradigm to existing knowledge in ways that show the root of a crisis more clearly than the laboratory can."
+      ]
+    },
+    {
+      "heading": "Crisis as a source of discovery",
+      "body": [
+        "Concentrating attention on one narrow area of trouble makes the scientific mind more able to recognise experimental anomalies for what they are. So crisis often creates new discoveries as well. Some of them come from accidents that focused work on an area of trouble makes likely. Others are predictions from a new hypothesis, whose success helps turn it into a paradigm for later work. Still others are effects that had been seen before, but were assimilated into known effects in ways that prevented anyone from noticing what they were.",
+        "Crisis, in other words, loosens the stereotypes and provides the data needed for a fundamental change of paradigm. Sometimes the shape of the new paradigm is already visible in the structure that the anomaly has been given. Einstein wrote that he could see the connection between the known anomalies in black-body radiation, the photoelectric effect and specific heats, before he had a substitute for classical mechanics.",
+        "More often, the new paradigm, or a clear enough hint of it, appears all at once. Sometimes it arrives in the middle of the night, in the mind of someone deeply immersed in the crisis. How the individual finds a new way of ordering the assembled data may remain a mystery. But one thing is almost always true: the people who achieve these inventions are either very young or new to the field whose paradigm they change. They are less committed to the old rules, so they can see that the rules no longer define a playable game, and imagine another set that can replace them."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "The people who build new paradigms are often newcomers, because they are less bound by the old rules."
+        }
+      ]
+    },
+    {
+      "heading": "Crisis symptoms are the real key",
+      "body": [
+        "Breakdown has many symptoms, and not all of them depend on whether a revolution follows. Confronted with anomaly or crisis, scientists change their research. The proliferation of competing articulations, the willingness to try anything, the open expression of discontent, the turn to philosophy and the debate over fundamentals are all symptoms of the move from normal to extraordinary research.",
+        "The notion of normal science depends on these symptoms even more than it depends on revolutions. They show that normal science is a state of stable research, and that a crisis is a state in which the rules have started to loosen."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Counter-instance",
+      "shortDefinition": "A result that contradicts a paradigm, which can be a puzzle to one scientist and a crisis to another.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Ad hoc adjustment",
+      "shortDefinition": "A change added to a theory only to fix one problem, often a sign of a crisis.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Extraordinary research",
+      "shortDefinition": "Research carried out during a crisis, when scientists test the limits of the rules and search for new ones.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Gestalt switch",
+      "shortDefinition": "A sudden change in how a familiar picture or set of facts is seen, used by Kuhn as a model for paradigm change.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "Which of your own beliefs would you keep even after several anomalies, and what would make you finally change it?"
+}

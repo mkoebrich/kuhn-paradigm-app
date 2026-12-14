@@ -1,0 +1,121 @@
+{
+  "id": "ch05",
+  "number": 5,
+  "title": "The priority of paradigms",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "Finding the paradigms of a field",
+      "body": [
+        "How can a historian find out what holds a research tradition together? One way is to study the field closely at a given time. Textbooks, lectures and laboratory exercises repeat the same few examples over and over. These examples show how the theory is applied, and they are the paradigms of the community.",
+        "Learning the trade means studying these examples and practising with them. Usually there is a blurred edge of achievements whose status is still disputed, but the core of solved problems and accepted techniques is clear. So paradigms of a mature community can be identified with reasonable ease."
+      ]
+    },
+    {
+      "heading": "Finding the rules is harder",
+      "body": [
+        "Identifying paradigms is not the same as identifying shared rules. The second task takes a different kind of work. The historian compares the paradigms of the community with each other and with the research reports. He looks for elements that the scientists may have pulled out of their paradigms and used as explicit principles.",
+        "Anyone who has tried this will know the result. Some of the generalisations that describe the shared beliefs are fine. Others sound too strong, and some members of the group would probably reject them if asked. Yet if the coherence of a tradition is to be explained through rules, some common ground must be specified. This is the source of a lasting frustration for historians."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Historians can agree that a paradigm is important without agreeing on the rules that make it important."
+        }
+      ]
+    },
+    {
+      "heading": "Agreeing on examples, not on explanations",
+      "body": [
+        "Scientists can agree that a famous achievement, such as the work of Newton, Lavoisier, Maxwell or Einstein, solves a group of outstanding problems for good. They may still disagree about why it works, or they may not even have tried to explain it.",
+        "A paradigm can guide research even without a standard interpretation. In this sense, normal science can be recognised by looking directly at the paradigms in use. That process is often helped by theory, but it does not depend on writing down rules. The existence of a paradigm does not even imply that a complete set of rules exists."
+      ]
+    },
+    {
+      "heading": "A detour through language",
+      "body": [
+        "These statements raise a problem. If there is no complete set of rules, what keeps a scientist inside a tradition? And what does 'direct inspection of paradigms' even mean?",
+        "The later philosopher Ludwig Wittgenstein worked on a similar question in a different context. He asked what we need to know to use words like 'chair', 'leaf' or 'game' without argument. The traditional answer is that we must know what a chair or a game is, meaning that we must grasp a set of features that all games share and only games share.",
+        "Wittgenstein concluded that no such set of features exists. Instead, games, chairs and leaves form family-like networks of overlapping resemblances. We recognise a new game because it resembles games we have already learned, not because it fits a checklist."
+      ],
+      "callouts": [
+        {
+          "type": "word to know",
+          "text": "Family resemblance: things that share overlapping features without sharing one feature all of them have."
+        }
+      ]
+    },
+    {
+      "heading": "Paradigms work like family resemblances",
+      "body": [
+        "Kuhn suggests that something similar holds for the research problems within one normal-scientific tradition. They do not all satisfy one explicit set of rules. They resemble each other, and they resemble parts of the established literature that the community already accepts.",
+        "Scientists work from models they learned through education and reading. They often do not know, and do not need to know, what makes those models count as paradigms. For that reason, the coherence of a research tradition may not come from a hidden body of rules at all.",
+        "The fact that scientists rarely ask what makes a problem legitimate does not prove that they know the answer. It may just show that the question does not feel relevant to their daily work. Paradigms may therefore be more binding, and more complete, than any set of rules that could be drawn from them."
+      ]
+    },
+    {
+      "heading": "Why education matters",
+      "body": [
+        "Scientists never learn concepts, laws and theories in the abstract. From the start they meet them through examples of how they are used. A new theory is always presented with applications to a concrete range of phenomena. Without such applications it would not even be a candidate for acceptance.",
+        "Once a theory is accepted, the same or similar applications move into textbooks. They are not decoration. Learning the theory depends on working through applications, both with pencil and paper and in the laboratory. A student of Newtonian dynamics learns what 'force', 'mass', 'space' and 'time' mean mainly by using them in problems, not from the definitions in the book.",
+        "This learning goes on throughout a scientific career. From the first course to the doctoral thesis, the problems become more complex, but they are still modelled on earlier achievements. Many scientists can talk well about the hypotheses behind their current research, but few can state the general rules of their field. Their skill shows in their work."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Did you learn your own field mainly through definitions or through solving examples?"
+        }
+      ]
+    },
+    {
+      "heading": "Debate returns when paradigms are shaken",
+      "body": [
+        "Normal science can proceed without explicit rules only as long as the community does not question the solutions it already has. When paradigms become uncertain, the search for rules suddenly becomes important.",
+        "This is what happens in pre-paradigm periods, when research is marked by frequent and deep debates about methods, problems and standards. These debates often define schools more than they produce agreement. Similar debates appeared in the development of seventeenth-century chemistry and early nineteenth-century geology.",
+        "Debates like these also return during scientific revolutions, when a paradigm is first under attack and then changed. The move from Newtonian to quantum physics produced many debates about the nature and standards of physics, and some of them continue today. The arrival of electromagnetic theory and statistical mechanics caused similar arguments. When the basic problems of a field have been solved, debates fade again."
+      ]
+    },
+    {
+      "heading": "Small revolutions and many overlapping worlds",
+      "body": [
+        "If normal science is so tightly bound, how can a change in paradigm affect only a small group of specialists? Science does not look like one monolithic structure. Seen as a whole, it often looks more like a loose collection of parts with little coherence between them.",
+        "Paradigms make this diversity easier to understand. Explicit rules are often shared by a very broad group of scientists, but paradigms need not be. Astronomers and taxonomic botanists learn from very different achievements. Even scientists in closely related fields may acquire different paradigms as they specialise.",
+        "Take all physical scientists. Almost all of them learn quantum mechanics, but they do not all learn the same applications. One person learns mainly the basic principles, another the applications to chemistry, another the physics of solids. What quantum mechanics means for each of them depends on the courses they took, the books they read and the journals they follow. A change in quantum mechanics may therefore be revolutionary for one subgroup and merely routine for another."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "The same theory can be a different paradigm for different groups of specialists."
+        }
+      ]
+    },
+    {
+      "heading": "A small example: what is a molecule?",
+      "body": [
+        "A researcher once asked a physicist and a chemist whether a single helium atom is a molecule. Both answered quickly, but their answers differed. For the chemist, helium was a molecule because it behaved like one in the kinetic theory of gases. For the physicist, it was not, because it showed no molecular spectrum.",
+        "Both were probably talking about the same particle. But they saw it through the lens of their own training and practice. Their experience of solving problems told each of them what a molecule must be. Their experiences had much in common, yet they did not lead to the same answer here."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Priority of paradigms",
+      "shortDefinition": "The idea that shared examples guide research more fundamentally than explicit rules do.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Family resemblance",
+      "shortDefinition": "A way of linking things through overlapping similarities, without one feature all share.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Learning by example",
+      "shortDefinition": "Scientists learn concepts mainly by applying them to concrete problems.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "What is the most important example in your own field that you learned by heart, without knowing its rule?"
+}
