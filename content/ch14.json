@@ -122,26 +122,26 @@
     {
       "term": "Disciplinary matrix",
       "shortDefinition": "Kuhn's replacement for 'paradigm' in the sense of a community's shared commitments: symbolic generalisations, models, values and exemplars that work together.",
-      "today": "",
-      "notes": ""
+      "today": "Peer review is now shaped by AI. An arXiv study estimated that about 20% of ICLR reviews in 2025 were AI-generated, and Science News reports that AI reviewers can be manipulated. The shared value of careful, accountable judgement is under strain.",
+      "notes": "https://arxiv.org/abs/2602.00319v1 | https://www.sciencenews.org/article/ai-tools-science-peer-review-problems"
     },
     {
       "term": "Symbolic generalisation",
       "shortDefinition": "An expression, such as F = ma, that scientists accept without question and that can be turned into logic or mathematics, often acting as both a law and a definition.",
-      "today": "",
-      "notes": ""
+      "today": "KIT's new DFG priority programme 'Quantum Software, Algorithms and Systems' (SPP 2514) starts in 2026 and aims at a full quantum software stack. Its algorithms have to work with probabilistic outputs and still give reliable results.",
+      "notes": "https://www.ingenieur.de/?p=10400 | https://www.computerwoche.de/article/4048330/die-quantensoftware-fur-morgen-entsteht-in-karlsruhe.html"
     },
     {
       "term": "Exemplar",
       "shortDefinition": "A concrete, solved problem that shows students and researchers how to see new situations as similar to ones they already know.",
-      "today": "",
-      "notes": ""
+      "today": "Evidence on AI diagnosis is mixed. The LungIMPACT trial in England found no significant speed-up in cancer diagnosis when AI prioritised chest X-rays (44 vs 46 days), while the MASAI screening trial of 105,934 women found 29% more cancers detected.",
+      "notes": "https://www.uclh.nhs.uk/news/ai-driven-technology-does-not-speed-lung-cancer-diagnosis | https://www.wolterskluwer.com/ko-kr/expert-insights/ai-in-healthcare-value-limits-and-what-to-verify-in-medical-imaging"
     },
     {
       "term": "Tacit knowledge",
       "shortDefinition": "Knowledge learned by doing science and by seeing examples, which cannot easily be turned into explicit rules.",
-      "today": "",
-      "notes": ""
+      "today": "A 2026 JAMA review says an accurate ADHD diagnosis needs a thorough clinical interview, confirmed onset before age 12 and impairment in two or more settings. Such judgement is learned by seeing many cases, not from a checklist alone.",
+      "notes": "https://www.southampton.ac.uk/news/2026/12/landmark-review-offers-guide-to-the-nature-diagnosis-and-treatment-of-adhd.page"
     }
   ],
   "reflection": "Which examples did you learn in your own field that taught you more than the rules did, and how would you describe the way of seeing they gave you?"

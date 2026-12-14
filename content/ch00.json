@@ -56,14 +56,14 @@
     {
       "term": "Paradigm (1962 sense)",
       "shortDefinition": "A widely recognised scientific achievement that provides model problems and solutions to a community for a time.",
-      "today": "",
-      "notes": ""
+      "today": "JWST confirmed MoM-z14 in January 2026 as the most distant galaxy yet detected, seen only about 280 million years after the Big Bang. It is one of many surprisingly bright early galaxies that challenge existing models and call for new theories.",
+      "notes": "https://www.stsci.edu/contents/news-releases/2026/news-2026-107 | https://www.space.com/astronomy/james-webb-space-telescope/james-webb-space-telescope-finds-most-distant-galaxy-ever-detected-it-looks-nothing-like-what-we-predicted"
     },
     {
       "term": "Pre-paradigm period",
       "shortDefinition": "The early stage of a field, in which several schools compete and no single achievement yet guides everyone.",
-      "today": "",
-      "notes": ""
+      "today": "AI research still lacks shared standards for checking claims. A 2026 survey acknowledged a reproducibility crisis in AI and machine learning, and NeurIPS renamed its datasets track to 'Evaluations & Datasets' to put evaluation itself under scrutiny.",
+      "notes": "https://arxiv.org/abs/2510.11595 | https://hai.stanford.edu/news/what-does-ai-mean-for-reproducible-science | https://dev.to/autonainews/neurips-2026-unveils-evaluations-track-50di"
     }
   ],
   "reflection": "What drew you to the subject you study now, and did it ever surprise you as much as physics surprised Kuhn?"

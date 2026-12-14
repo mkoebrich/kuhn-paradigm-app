@@ -113,8 +113,8 @@
     {
       "term": "Learning by example",
       "shortDefinition": "Scientists learn concepts mainly by applying them to concrete problems.",
-      "today": "",
-      "notes": ""
+      "today": "RADAR, an AI assistant for abdominal CT reported in Science in September 2026, learns from broad radiology data rather than from labelled examples for each disease. This changes what counts as a training case for the system.",
+      "notes": "https://connectsci.au/news/news-parent/10121/AI-assistant-helps-radiologists-diagnose-abdominal"
     }
   ],
   "reflection": "What is the most important example in your own field that you learned by heart, without knowing its rule?"

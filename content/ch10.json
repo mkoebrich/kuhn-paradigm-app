@@ -148,8 +148,8 @@
     {
       "term": "Gestalt switch",
       "shortDefinition": "A sudden change in how a familiar picture is seen, such as a duck becoming a rabbit, used by Kuhn as a model for paradigm change.",
-      "today": "",
-      "notes": ""
+      "today": "A 2026 survey in ACL Findings organises mechanistic interpretability around three steps: locating, steering and improving model behaviour. Researchers increasingly read a model's internal activations as structures, which is a kind of change in how the same system is seen.",
+      "notes": "https://aclanthology.org/2026.findings-acl.502.pdf"
     },
     {
       "term": "Impetus theory",

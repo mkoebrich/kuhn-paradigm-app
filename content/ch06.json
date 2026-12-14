@@ -127,8 +127,8 @@
     {
       "term": "Anomaly",
       "shortDefinition": "A result that violates the expectations created by the current paradigm.",
-      "today": "",
-      "notes": ""
+      "today": "Waymo recalled 3,871 vehicles in June 2026 after finding its system could enter freeway construction zones. Its overall crash data remain far better than human benchmarks, so this rare failure is the anomaly that deserves attention.",
+      "notes": "https://www.techrepublic.com/article/news-robotaxi-safety-scaling-edge-cases/ | https://axios.com/2026/07/23/waymo-robotaxis-av-crash-study"
     },
     {
       "term": "Instrumental expectation",

@@ -118,26 +118,26 @@
     {
       "term": "Progress (within a community)",
       "shortDefinition": "Progress as seen from inside a shared paradigm, where solved problems add up, but which looks much less clear between rival schools.",
-      "today": "",
-      "notes": ""
+      "today": "A 2026 study of 176 climate models over 30 years found that their temperature maps have become markedly more accurate, so progress is now limited mainly by observational data. The CMIP7 scenarios also dropped the worst-case SSP5-8.5 scenario.",
+      "notes": "https://www.uni-hamburg.de/en/newsroom/presse/2026/pm12.html | https://www.energiezukunft.eu/klimakrise/neuer-rahmen-fuer-cmip7-klimaszenarien-verengt-prognosebereich"
     },
     {
       "term": "Insulation",
       "shortDefinition": "The separation of scientific communities from laypeople and everyday demands, which lets scientists choose and solve problems more efficiently.",
-      "today": "",
-      "notes": ""
+      "today": "A 2026 Pew survey found that 77% of US adults have at least a fair amount of confidence in scientists, about the same as the year before. Scientists remain insulated from much of public debate, but their standing with the public still matters.",
+      "notes": "https://www.pewresearch.org/science/2026/01/15/americans-confidence-in-scientists/"
     },
     {
       "term": "Evolution without a goal",
       "shortDefinition": "Change that moves away from primitive beginnings without moving toward a fixed end point, used by Kuhn as a model for science.",
-      "today": "",
-      "notes": ""
+      "today": "Studies found that words favoured by ChatGPT, such as 'delve', rose in spoken English after 2022, and one study across 34 languages found rising use of AI-overused words in 26 of them. Language changes here without a fixed destination, which makes it a fair test of Kuhn's analogy.",
+      "notes": "https://arxiv.org/pdf/2508.00238 | https://arxiv.org/pdf/2605.25358"
     },
     {
       "term": "Solved problem as unit",
       "shortDefinition": "The idea that scientific achievement is measured in solved problems, which is why progress is so central to science.",
-      "today": "",
-      "notes": ""
+      "today": "Casgevy's approval, first in the UK and then in the US, counts as a solved problem for sickle cell disease. Gene-editing developers now move on to the next target, such as Intellia's liver therapy, which the FDA is reviewing.",
+      "notes": "https://singularityhub.com/2026/11/24/fda-set-to-approve-first-crispr-therapy-that-edits-genes-inside-the-body/"
     }
   ],
   "reflection": "If progress does not mean getting closer to a final truth, what would count as progress in your own field, and who would be the judge?"
