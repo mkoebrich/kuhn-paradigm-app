@@ -1,10 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#fff"/>
-  <rect x="24" y="24" width="464" height="464" rx="56" fill="#000"/>
-  <!-- open book: two pages -->
-  <path d="M256 150 C210 120 150 118 100 134 V366 C150 350 210 352 256 382 Z" fill="#fff"/>
-  <path d="M256 150 C302 120 362 118 412 134 V366 C362 350 302 352 256 382 Z" fill="#fff"/>
-  <!-- shifting arrow: one frame to the next -->
-  <path d="M150 250 H214 M190 224 L216 250 L190 276" fill="none" stroke="#000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="336" cy="250" r="34" fill="none" stroke="#000" stroke-width="18"/>
+  <rect width="512" height="512" fill="#74288A"/>
+  <path d="M256 140 C210 112 150 110 96 128 V372 C150 354 210 356 256 388 Z" fill="#FFFFFF"/>
+  <path d="M256 140 C302 112 362 110 416 128 V372 C362 354 302 356 256 388 Z" fill="#FFFFFF" fill-opacity="0.82"/>
+  <path d="M146 250 H214 M190 222 L218 250 L190 278" fill="none" stroke="#74288A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="338" cy="250" r="36" fill="#F0B429"/>
 </svg>
