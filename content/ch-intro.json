@@ -1,0 +1,127 @@
+{
+  "id": "intro",
+  "number": 0,
+  "title": "Introduction (2012): what Kuhn's book does today",
+  "sourceNote": "Paraphrased study notes on Ian Hacking's introduction to the 50th anniversary edition. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "Why the book still reads as urgent",
+      "body": [
+        "Hacking's introduction starts from the book's own ambition. Kuhn wanted to change how people picture science, which is the activity that shapes so much of modern life. Hacking argues that he largely succeeded, and that the book's ideas have spread far beyond the history departments where it was first discussed.",
+        "Hacking also reminds readers that the book is a product of its time. In 1962 physics was the science that set the public agenda, and the Cold War made its military uses impossible to ignore. Today the attention has moved toward biology and biotechnology. Reading Kuhn now means asking which parts of his picture still fit the sciences that matter most today."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Kuhn wrote to change how we see science, not only to describe it."
+        }
+      ]
+    },
+    {
+      "heading": "Historian or philosopher?",
+      "body": [
+        "Kuhn is often described as a historian of science, but he later insisted on his philosophical concerns too. The book had an early impact on historians, but its longer-lasting influence has been on the philosophy of science and on public culture. Hacking's introduction takes that wider view as its starting point."
+      ]
+    },
+    {
+      "heading": "The map of the argument",
+      "body": [
+        "Kuhn gave his argument a clear sequence and named its parts: normal science, puzzle-solving, paradigm, anomaly, crisis and revolution. Some of these words, paradigm above all, have since entered everyday speech. The sequence is neat, and that neatness is both its strength and its weakness. Real history rarely looks so orderly. Still, the sequence can be tested against actual cases, and historians can check whether a given change in their field followed it."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Kuhn's sequence is a simplified map of a messy territory. Its value lies in testing it against real cases."
+        }
+      ]
+    },
+    {
+      "heading": "Revolution as a borrowed word",
+      "body": [
+        "Revolution first meant political upheaval, and Kuhn borrowed it for science. Hacking notes that the philosopher Immanuel Kant had already used the word for changes in the sciences. Kuhn's usage was narrower than the seventeenth-century 'scientific revolution' and more specific: one paradigm replaces another.",
+        "Karl Popper was the most widely read philosopher of science before Kuhn. Popper saw science as bold conjectures tested by refutation. Kuhn kept some of that vocabulary but moved the emphasis to the communities that carry out research and to the way they change their minds together.",
+        "The word revolution has since been stretched far beyond its meaning in Kuhn's sense. Used in advertising, it now often just means new. Reading Kuhn carefully is a way to get the older, sharper meaning back."
+      ]
+    },
+    {
+      "heading": "Normal science as puzzle-solving",
+      "body": [
+        "Kuhn's account of normal science surprised many readers. Normal science is the work of solving the puzzles a field leaves open, much like working through a set of exercises with a known method. Many working scientists still recognise their own daily work in this description, which is one reason the account has lasted.",
+        "Kuhn put theory at the centre and gave experiment less weight. Later historians have stressed that theoretical, experimental and instrumental research each have a good deal of independence. Even inside normal science there can be real novelty, but of an experimental or instrumental kind that a theory-centred picture misses. The long search for the Higgs particle shows both sides: it confirms what physics already teaches, and it also trains people and tools for discoveries nobody has predicted."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Think about your own recent work. How much of it was solving a puzzle inside an accepted framework, and how much broke with it?"
+        }
+      ]
+    },
+    {
+      "heading": "The word 'paradigm' and its troubles",
+      "body": [
+        "Before Kuhn, paradigm was a fairly technical word. After him it became a cliché, and the phrase paradigm shift now appears everywhere. Readers complained from the start that Kuhn used the word in too many ways. Later Kuhn distinguished a global sense, meaning the whole shared commitments of a community, from a local sense, meaning a shared model or exemplar. He admitted he had lost control of the word and later dropped it. Hacking argues that readers today can restore the sense that matters most.",
+        "The history of the word helps. In Aristotle's rhetoric, a paradigm was a clear example that the audience already accepted and that was used to argue that a disputed case is just like it. Latin turned the idea into exemplum, and in grammar a paradigm became a model to imitate. In the twentieth century, philosophers in Vienna and in Cambridge used the word in their own ways, so it was already in the air when Kuhn wrote. The sense that deserves most attention is the paradigm as a shared example, learned by solving problems."
+      ]
+    },
+    {
+      "heading": "Anomaly, crisis and why theories are not simply thrown out",
+      "body": [
+        "Normal science rarely aims at surprise. Discovery comes when something goes wrong and a result contradicts what was expected. An anomaly is such a result, and it often takes a long time to be recognised as one. Not every anomaly matters. Robert Brown noticed pollen grains jittering under a microscope in 1827, and for a long time it was a curiosity, until molecular theory explained it.",
+        "Crisis and theory change go together. Anomalies become stubborn, and tinkering does not fit them into established science. Yet Kuhn insisted that such trouble does not, by itself, lead to a theory's rejection. A theory is dropped only when a better one is ready to take its place, because giving up a paradigm with nothing to put in its place would mean giving up science altogether. A crisis is a period of unusual research: many competing proposals, open dissatisfaction, debate about foundations. New ideas, methods and theories come out of it."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "In Kuhn's view, a theory is replaced by a better alternative, not dropped simply because it has problems."
+        }
+      ]
+    },
+    {
+      "heading": "Different worlds and incommensurability",
+      "body": [
+        "Most people accept that a community's or a person's view of the world can change. Kuhn wanted to go further and suggested that scientists who work in a changed field work in a different world. Critics call this a metaphor, since in the strict sense there is only one world. Kuhn himself kept to a cautious 'may want to say' form in print. He never stated outright that chemists lived in one world after Lavoisier and in another after Dalton.",
+        "The argument about different worlds was tied to a larger fight over incommensurability. Stanley Cavell and Paul Feyerabend were part of the discussion, and it became a big philosophical dispute about whether successive theories can be compared at all. The dispute was partly fed by logical empiricism. If a term like electron gets its meaning from its theory, then a change of theory changes the meaning, and the rival claims cannot be set against each other. Mass, which is central to both Newton and Einstein, became a favourite example. Kuhn was accused both of denying the rationality of science and of being a prophet of relativism. Hacking considers both charges mistaken. Kuhn accepted standard criteria for good theories, such as accuracy, consistency, scope, orderliness and fruitfulness, and in that sense he was a rationalist."
+      ]
+    },
+    {
+      "heading": "Progress, truth and the sociologists",
+      "body": [
+        "Within normal science, progress looks cumulative. A revolution breaks some of that continuity, because a new paradigm poses new problems and sets old ones aside. Kuhn's progress is progress away from earlier views of the world that ran into serious trouble. It is not progress toward a fixed final goal. That contrasts with a long Western tradition that imagines one complete and true account of everything, and with many physicists who assume such an account is waiting to be found.",
+        "Kuhn said very little about truth as such. Some sceptics took his work as backing for denying truth altogether, and Kuhn disliked that use. The book did give a large push to sociological studies of science, which grew into what is now called science studies. Kuhn was hostile to some of those developments. Hacking calls them growing pains and counts science studies as one of Kuhn's lasting legacies."
+      ]
+    },
+    {
+      "heading": "Success and afterlife",
+      "body": [
+        "The book first appeared as a volume in a series called the International Encyclopedia of Unified Science, a project begun by Otto Neurath and members of the Vienna Circle. The series was already fading when Kuhn submitted his manuscript, which is a little ironic, since the book undermined much of the positivist programme behind it. The first printing sold modestly. The paperback sold far better, and by 1971 the first edition had passed ninety thousand copies. The second edition, with its postscript, carried sales further. By the mid-1980s the total was near 650,000. The book became one of the most cited works of its century, and it changed the image of science that many people carry."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Structure of scientific revolutions",
+      "shortDefinition": "Kuhn's sequence: normal science, anomaly, crisis, and revolution that establishes a new paradigm.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Puzzle-solving (normal science)",
+      "shortDefinition": "Research that refines an accepted framework, rather than aiming at major novelty.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Incommensurability (introduction)",
+      "shortDefinition": "The idea that after a revolution the old and new theories cannot be compared directly, because key terms have changed meaning.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Progress away from",
+      "shortDefinition": "Kuhn's idea that revolutions move science away from conceptions that ran into serious problems, not toward a fixed final truth.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "What would you need to see to believe that a change in your field was a revolution rather than an ordinary addition to knowledge?"
+}
