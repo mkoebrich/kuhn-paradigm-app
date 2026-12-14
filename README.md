@@ -1,8 +1,9 @@
 # Kuhn Paradigm
 
 An offline-first study app for Thomas Kuhn's *The Structure of Scientific Revolutions*.
-The content is paraphrased study notes (not quotations). Built for E-Ink readers
-(tested target: Boox Picco): high contrast, grayscale, no animations, large tap targets.
+The content is paraphrased study notes (not quotations). Designed for the iPhone
+(iOS Safari, "Add to Home Screen"): plum and gold colour scheme, safe-area aware,
+large tap targets, no animations.
 
 Plain HTML, CSS and JavaScript. No framework, no build step.
 
@@ -15,18 +16,18 @@ python3 -m http.server 8080
 ```
 
 Open `http://localhost:8080/`. After the first load the app works offline.
-To install it, use the browser's "Add to Home screen" / "Install app".
+On iPhone: open the hosted URL in Safari, then Share → *Add to Home Screen*.
 
 ## Files
 
 | Path | Purpose |
 | --- | --- |
 | `index.html` | App shell |
-| `css/style.css` | Styles (light/dark, four text sizes) |
+| `css/style.css` | Styles (plum and gold, light/dark, four text sizes) |
 | `js/app.js` | Router, rendering, storage, export |
 | `service-worker.js` | Precaches all files for offline use |
 | `manifest.webmanifest` | PWA manifest |
-| `icons/` | `icon.svg` (source) and PNG icons |
+| `icons/` | `icon.svg` (source) and PNG icons (180 px is the iOS home-screen icon) |
 | `content/` | Chapter JSON. **Read-only for the app; do not edit.** |
 
 Reading order: `ch-intro.json` (intro), then `ch00.json` … `ch15.json`.
@@ -34,11 +35,11 @@ Reading order: `ch-intro.json` (intro), then `ch00.json` … `ch15.json`.
 ## Features
 
 - Back / Next on every page; contents page with read and bookmark status.
-- Section cards with callouts (`key idea`, `think about it`, `word to know`) styled differently by border and fill, not by color.
+- Section cards with callouts (`key idea`, `think about it`, `word to know`) each with its own colour and label.
 - Collapsible concepts. Empty `today` / `notes` fields are hidden; `notes` is a ` | `-separated list of URLs shown as a link list.
 - A reflection question per chapter with a notes field (autosaved).
 - Section bookmarks and a manual "Mark as read" button.
-- Settings: light/dark, text size, export, delete all data.
+- Settings: theme (automatic, light or dark), text size, export, delete all data.
 - No quiz, no timer, no animation.
 
 ## Storage
