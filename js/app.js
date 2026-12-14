@@ -40,7 +40,7 @@
   /* ---------- storage ---------- */
   var memory = null;
   function defaults() {
-    return { v: 1, read: {}, bookmarks: {}, notes: {}, last: null, settings: { theme: 'light', size: 'm' } };
+    return { v: 1, read: {}, bookmarks: {}, notes: {}, last: null, settings: { theme: 'auto', size: 'm' } };
   }
   function load() {
     var raw = null;
@@ -52,7 +52,7 @@
         ['read', 'bookmarks', 'notes'].forEach(function (k) { if (p && typeof p[k] === 'object' && p[k]) s[k] = p[k]; });
         if (p && typeof p.last === 'string') s.last = p.last;
         if (p && p.settings) {
-          if (p.settings.theme === 'dark') s.settings.theme = 'dark';
+          if (p.settings.theme === 'dark' || p.settings.theme === 'light') s.settings.theme = p.settings.theme;
           if (SIZES.some(function (z) { return z[0] === p.settings.size; })) s.settings.size = p.settings.size;
         }
       } catch (e) { /* corrupt data: start fresh */ }
@@ -67,10 +67,9 @@
 
   function applySettings() {
     var r = document.documentElement;
-    r.setAttribute('data-theme', state.settings.theme);
+    if (state.settings.theme === 'auto') r.removeAttribute('data-theme');
+    else r.setAttribute('data-theme', state.settings.theme);
     r.setAttribute('data-size', state.settings.size);
-    var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', state.settings.theme === 'dark' ? '#000000' : '#ffffff');
   }
 
   function bookmarksOf(id) { return Array.isArray(state.bookmarks[id]) ? state.bookmarks[id] : []; }
@@ -348,7 +347,7 @@
     mainEl.appendChild(el('h1', { text: 'Settings' }));
 
     var themeRow = el('div', { class: 'row' });
-    [['light', 'Light'], ['dark', 'Dark']].forEach(function (t) {
+    [['auto', 'Automatic (follows iPhone)'], ['light', 'Light'], ['dark', 'Dark']].forEach(function (t) {
       themeRow.appendChild(el('button', { type: 'button', 'aria-pressed': String(state.settings.theme === t[0]), text: t[1], onclick: function () {
         state.settings.theme = t[0]; save(); applySettings(); render();
       } }));
