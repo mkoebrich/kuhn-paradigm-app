@@ -1,0 +1,174 @@
+{
+  "id": "ch10",
+  "number": 10,
+  "title": "Revolutions as changes of world view",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "Does the world itself change?",
+      "body": [
+        "Looking back at past research, a historian may feel tempted to say that when paradigms change, the world changes with them. A new paradigm leads scientists to new instruments and new places to look. More importantly, during a revolution scientists see new things even when they use familiar instruments in familiar places. It is as if the whole community had been moved to another planet, where familiar objects look different and unfamiliar ones appear as well.",
+        "Nothing like that literally happens. There is no physical move, and outside the lab, daily life goes on as before. Still, paradigm changes really do make scientists see their research world differently. Since they can only reach that world through what they see and do, it is reasonable to say that after a revolution, scientists are working in a different world."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "The planet stays the same, but the community looking at it no longer sees the same things in it."
+        }
+      ]
+    },
+    {
+      "heading": "Gestalt switches as prototypes",
+      "body": [
+        "The famous picture-switch experiments are useful models here. A duck seen before a revolution becomes a rabbit afterwards. Someone who first sees the outside of a box from above may later see its inside from below. Such shifts are usually gradual and almost never reversible, but they are common in scientific training. A student looking at a contour map sees lines on paper, while a cartographer sees a landscape. A student looking at a bubble-chamber photograph sees broken lines, while a physicist sees familiar particle events. After enough of these shifts, the student becomes a member of the scientist's world."
+      ]
+    },
+    {
+      "heading": "Perception is trained, not just received",
+      "body": [
+        "The world a student enters is not fixed once and for all by nature alone. It is shaped by the environment together with the tradition the student has been trained in. When that tradition changes, the scientist must learn to see again. In some familiar situations, he has to learn a new gestalt. Afterwards, parts of his research world may seem incommensurable with the old one. This is one reason why schools guided by different paradigms always talk a little past each other.",
+        "Psychology supports this idea. In one famous experiment, people wear goggles with inverting lenses. At first, the whole world looks upside down and the experience is deeply disorienting. After learning, the visual field seems to flip back, and objects look normal again. The person's perception has been transformed, not just their interpretation. Likewise, subjects who were shown anomalous playing cards could only see them after enough exposure had given them new categories."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Have you ever had to relearn how to see something, like a sign, a map or a sound, after someone explained it differently?"
+        }
+      ]
+    },
+    {
+      "heading": "Why scientists do not report a switch",
+      "body": [
+        "Scientists rarely say directly that they used to see one thing and now see another. A convert to Copernicanism does not say, 'I used to see a planet, now I see a satellite.' That phrasing would suggest that the old view had once been correct. A convert is more likely to say, 'I once took the moon to be a planet, but I was mistaken.' So if a perceptual shift has happened, we should not expect direct testimony about it. We need to look for indirect and behavioural evidence that the scientist now works differently."
+      ]
+    },
+    {
+      "heading": "Uranus and the eager astronomers",
+      "body": [
+        "William Herschel's discovery of Uranus is a close parallel to the anomalous-card experiment. Between 1690 and 1781, several astronomers, some of the best in Europe, saw a star at positions that we now know were occupied by Uranus. One of them even observed the object on four nights in 1769 without noticing the movement that could have revealed it as a planet.",
+        "Herschel saw something odd in 1781 and postponed identifying the object. Only when he noticed its motion did he announce a new comet. After comet orbits failed to fit, Lexell suggested it was probably a planet. The sky had changed for astronomers: a body observed for almost a century was now seen differently, because it no longer fitted the old categories of star and comet.",
+        "The shift in vision did not stop there. It probably helped astronomers prepare for the rapid discovery of asteroids after 1801, which were small enough not to show the anomalous magnification that had alerted Herschel. Astronomy also offers other examples. After Copernicus, Western astronomers began to see change in the heavens, while Chinese records had earlier noted new stars and sunspots. Comets too were now seen to move through space that had once been reserved for planets and stars."
+      ]
+    },
+    {
+      "heading": "Electricity: from effluvia to attraction",
+      "body": [
+        "In the seventeenth century, electricians saw chaff particles rebound from electrified bodies while guided by effluvium theories. Modern observers would see electrostatic repulsion. But with one ignored exception, repulsion was not seen as a basic effect until Hauksbee's large apparatus magnified it. Through his work, repulsion suddenly became the fundamental manifestation of electrification, and attraction became the thing that needed explaining.",
+        "Later, after Franklin's paradigm, the Leyden jar was seen as a condenser, in which the shape of the jar and the glass were not essential. Two metal plates with an insulator between them became the prototype of the whole class of devices."
+      ]
+    },
+    {
+      "heading": "Chemistry: the oxygen example",
+      "body": [
+        "Lavoisier saw oxygen where Priestley had seen dephlogisticated air. But learning to see oxygen also meant seeing many other substances differently. Where Priestley had seen an elementary earth, Lavoisier saw a compound ore. Overall, Lavoisier saw nature differently. Without some fixed nature he could have 'seen differently', the simplest description is that after discovering oxygen, Lavoisier worked in a different world."
+      ]
+    },
+    {
+      "heading": "Galileo's pendulum",
+      "body": [
+        "For centuries, people had watched heavy bodies swing on strings. To Aristotelians, a swinging stone was simply falling with difficulty and reaching rest only after a long, tortuous motion. Galileo saw a pendulum: a body that almost repeats its motion again and again. Having seen this, he built much of his new dynamics around the pendulum. From it he derived his strongest arguments that weight does not change the rate of fall, and the relation between height and speed on inclined planes.",
+        "Why did this shift happen? Not because Galileo observed more accurately, since an Aristotelian's description was just as accurate. What mattered was that Galileo was trained in the impetus theory, a late medieval paradigm in which motion is kept going by an internal power given by the thrower. The fourteenth-century scholastics Buridan and Oresme were the first to see anything like a pendulum in oscillating motion. Oresme's account of the swinging stone was very close to Galileo's. Until the impetus paradigm existed, there were no pendulums to see, only swinging stones."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Pendulums did not exist for the Aristotelians. They appeared after a new way of seeing motion was invented."
+        }
+      ]
+    },
+    {
+      "heading": "The usual objection: it is only interpretation",
+      "body": [
+        "Many readers will say that only the interpretation of fixed observations changes. Priestley and Lavoisier saw the same oxygen but interpreted it differently. Aristotle and Galileo saw the same pendulum but understood it differently.",
+        "Kuhn says this view belongs to a long philosophical tradition that started with Descartes, and it has served science and philosophy well. But even that tradition shows signs of strain. The data are not stable either. A pendulum is not a falling stone, and oxygen is not dephlogisticated air. The move from one view to another is not like interpretation at all. Scientists who embrace a new paradigm are like someone wearing inverting lenses: they meet the same objects and find them transformed in many details."
+      ]
+    },
+    {
+      "heading": "Interpretation works inside a paradigm, not between them",
+      "body": [
+        "Scientists do interpret observations all the time, and each interpretation assumes a paradigm. Within a paradigm, interpretation is the central activity of normal science. But normal science can only refine a paradigm, not correct it. Anomalies build up until a crisis, and a crisis ends not by careful argument alone but by a sudden, unstructured event, like the gestalt switch. Scientists describe these moments as scales falling from the eyes, or as a flash of light that suddenly makes a puzzle's parts fit. Sometimes the solution even comes in sleep.",
+        "This kind of insight draws on past experience, both the anomalous and the familiar. But it does not link single items of experience to a theory in an orderly way. It gathers large portions of experience and rearranges them into a different set that can be connected to the new paradigm, but not to the old one."
+      ]
+    },
+    {
+      "heading": "Aristotle, Galileo and the falling stone",
+      "body": [
+        "Aristotle's concepts for a falling stone included its weight, the height it was raised from, the resistance of the medium and the time it took to come to rest. Galileo's concepts were different. He cut out the medium, borrowed the idea of symmetrical and enduring motion from the impetus theory, and was drawn to the circular form of motion. So he measured only weight, radius, angle and time per swing. Interpretation hardly seemed necessary, because regularities such as the pendulum's independence of amplitude were nearly visible on inspection.",
+        "Even Aristotle's simpler case shows the difference. For him, the important measures of a falling motion were total distance and total time, which give what we call average speed rather than speed. He also understood distance as the distance to the final resting point, not the distance from the start. Later scholastic criticism changed this, and Galileo worked in that changed world. He could still explain why Aristotle had seen what he did, but his immediate experience of falling stones was not the same as Aristotle's."
+      ]
+    },
+    {
+      "heading": "Observation is not a neutral floor",
+      "body": [
+        "Should we avoid this talk of immediate experience altogether? Perhaps we should talk instead about the laboratory operations that scientists perform, or about a neutral observation language. But such a language has not been produced. The attempts that come closest start from a current theory and remove everything that is not logical or perceptual. The result is a language that carries the expectations of the theory and fails the moment those expectations are violated.",
+        "So we should accept that scientists are right to treat oxygen, pendulums and perhaps atoms and electrons as the basic ingredients of their experience. Over generations, the paradigm-shaped experience of the community fills the scientist's world with planets, pendulums and condensers. Measurements and retinal impressions are elaborate constructs, which experience can reach only when a scientist sets them up for research."
+      ]
+    },
+    {
+      "heading": "Children, planets and paradigms",
+      "body": [
+        "Learning to see does not happen piece by piece. Scientists and laypeople sort out whole areas of experience together. A child who first calls every person 'mama', then only his mother, is learning more than a word. He is learning differences between males and females, and how most females will treat him. His expectations and behaviour change along with his world. In the same way, the Copernicans who stopped calling the sun a planet were changing the meaning of 'planet', so that it could still draw useful distinctions in a world where all celestial bodies were now seen differently."
+      ]
+    },
+    {
+      "heading": "Operations shift too",
+      "body": [
+        "Laboratory operations also change with paradigms. After a revolution, many old measurements become irrelevant and are replaced. Nobody runs the same tests on oxygen as on dephlogisticated air. But these changes are never total. After a revolution, scientists work with many of the same instruments, and describe many of the same manipulations in the same terms. What changes is how these operations relate to the paradigm and what concrete results they give. Dalton's work shows this clearly."
+      ]
+    },
+    {
+      "heading": "Dalton and the meaning of a mixture",
+      "body": [
+        "In the eighteenth and early nineteenth centuries, chemists widely believed that atoms were held together by forces of affinity. Silver dissolved in acid because acid particles attracted silver more strongly than silver attracted its own kind. Within this theory, the line between a mixture and a compound was drawn by the signs of a chemical union, such as heat, light or effervescence. In many intermediate cases, such as salt in water or oxygen in air, these signs were of little use. Most chemists therefore treated these cases as chemical combinations.",
+        "Since affinity theory was well supported, Dalton's view that air was a mixture left him unable to explain why the heavier oxygen did not settle to the bottom. His atomic theory created an anomaly where there had been none. Still, the eighteenth-century chemists' distinction was not just a matter of definition. It was part of their whole way of viewing their field, and it came before any particular test."
+      ]
+    },
+    {
+      "heading": "Fixed proportions and the tautology",
+      "body": [
+        "Before Dalton, chemists knew that many compounds had fixed proportions by weight. But nobody could generalise this, because the many counter-examples such as glass or salt in water could not be fitted. The debate between Proust and Berthollet ended inconclusively. Proust thought every reaction occurred in fixed proportion, and Berthollet thought they did not. Each used real evidence, but they were talking past each other. Where Berthollet saw a variable compound, Proust saw a mixture. No experiment or change of definition could settle that.",
+        "Dalton, who was then working as a meteorologist on the absorption of gases, approached chemistry from outside. He assumed that atoms combine in simple whole-number ratios. That assumption let him calculate the sizes and weights of atoms, but it also turned the law of fixed proportions into a tautology. For Dalton, any reaction that did not follow fixed proportions was simply not chemical. A law that experiment could not have established before became a constitutive principle that no measurement could overturn. This may be the fullest example of a scientific revolution."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Dalton's new framework made old data look different: the same experiments now showed a 2:1 pattern that had been hidden before."
+        }
+      ]
+    },
+    {
+      "heading": "The data themselves change",
+      "body": [
+        "Dalton's theory was widely resisted, and Berthollet never accepted it. But Dalton's framework was more fruitful than Proust's. It explained more, suggested new experiments, and changed how chemists wrote about compounds. Once they described carbon's combinations as one part combining with one or two parts of oxygen, the 2:1 ratio appeared again and again in old data. Even Proust's own copper measurements gave a ratio that did not match Dalton's. Much of the data still had to be brought into line with the theory, and that took nearly another generation.",
+        "So the numerical data of chemistry changed as well. After Dalton, even the percentage composition of well-known compounds was different. This is perhaps the clearest sense in which scientists work in a different world after a revolution."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Gestalt switch",
+      "shortDefinition": "A sudden change in how a familiar picture is seen, such as a duck becoming a rabbit, used by Kuhn as a model for paradigm change.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Impetus theory",
+      "shortDefinition": "A medieval idea that a moving body keeps moving because of an internal power given to it, which made the pendulum visible to Galileo.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Affinity theory",
+      "shortDefinition": "An eighteenth-century view that atoms are held together by forces of attraction, which shaped what chemists counted as a compound.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Incommensurability (in perception)",
+      "shortDefinition": "The idea that scientists in different paradigms do not simply see the same things with different interpretations, but see different things.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "When you look at the same situation as a colleague who was trained differently, what do you see that they do not, and what do they see that you miss?"
+}

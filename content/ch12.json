@@ -1,0 +1,143 @@
+{
+  "id": "ch12",
+  "number": 12,
+  "title": "How revolutions are resolved",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "Who starts a revolution?",
+      "body": [
+        "The textbooks discussed in the last chapter are written only after a revolution has settled. But how does a new candidate for paradigm take over from the old one? Any new interpretation of nature, whether a discovery or a theory, first appears in the minds of one or a few people. They learn to see science and the world differently, and their ability to do so is helped by two circumstances that are rare among other members of the profession.",
+        "First, they have concentrated their attention on the problems that caused the crisis. Second, they are often young, or new to the troubled field, so practice has committed them less deeply to the old world view and its rules. How do they then convert the whole profession, or the relevant subgroup, to their way of seeing? And what makes a group give up one tradition of normal research in favour of another?"
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Revolutions usually begin with people who have the least to lose from the old rules."
+        }
+      ]
+    },
+    {
+      "heading": "Why this question matters",
+      "body": [
+        "These questions matter because the historian can only offer this kind of reconstruction when the philosopher asks how established theories are tested, verified or falsified. In normal science, the researcher is a solver of puzzles, not a tester of paradigms. While searching for a solution, he may try several approaches and drop the ones that fail, but he is not testing the paradigm itself. He is like a chess player, trying moves within the rules of the game and not questioning the rules.",
+        "A paradigm is only tested when persistent failure on an important puzzle has created a crisis. Even then, it is usually tested against a rival, not against nature alone. In this sense, testing is part of a competition between two paradigms for the loyalty of the scientific community."
+      ]
+    },
+    {
+      "heading": "Comparing theories instead of proving them",
+      "body": [
+        "Philosophers of verification have developed ideas that seem to match this picture. Most now ask not whether a theory is verified, but how probable it is in light of the evidence we actually have. To answer this, some compare the ability of different theories to explain the evidence. But probabilistic approaches usually depend on a neutral observation language, and as earlier chapters argued, no such language exists. Any alternative tests and theories must come from within a paradigm, so these approaches hide as much as they reveal.",
+        "Karl Popper, by contrast, rejects verification altogether and stresses falsification. Kuhn finds this close to his own view that anomalies prepare for new theories. But anomalies are not the same as falsifying instances. No theory ever solves all the puzzles it faces, and the imperfect fit between data and theory is what defines many normal puzzles in the first place. If every failure counted against a theory, every theory would be rejected at all times. Kuhn suggests that falsification is only one stage. The other is verification: the triumph of a new paradigm over an old one."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "If one unexplained result could kill any theory, would science be able to build anything at all?"
+        }
+      ]
+    },
+    {
+      "heading": "Better fit, not perfect fit",
+      "body": [
+        "Historians should not ask whether a single theory agrees with the facts, because all significant theories agree with the facts only more or less. A more useful question is which of two competing theories fits the facts better. Priestley's and Lavoisier's theories did not match observations perfectly, but most contemporaries needed barely a decade to decide that Lavoisier's theory fitted better.",
+        "But this makes the choice between paradigms look easier and more familiar than it is. If there were only one set of problems, one world in which to work on them, and one set of standards, the choice could be settled by counting problems solved. In reality, the proponents of rival paradigms are always at least slightly at cross-purposes. Like Proust and Berthollet, they talk partly past each other. Neither can prove their case."
+      ]
+    },
+    {
+      "heading": "Why proponents cannot fully meet",
+      "body": [
+        "Several reasons make full contact between paradigms impossible. Rival groups often disagree about which problems any new candidate must solve, and about what a good scientific explanation is. Newton's dynamics was resisted because it implied that gravity is an innate force, and that answer had been ruled out by Aristotle and Descartes. Once Newton's theory was accepted, the question was banished from science. Lavoisier's theory likewise stopped chemists asking why metals are alike, a question phlogiston chemistry had both asked and answered. Such losses are not always permanent: in the twentieth century, questions about the properties of chemical substances came back into science.",
+        "A new paradigm also keeps much of the old vocabulary and apparatus, but uses them in new relationships. When laymen mocked Einstein's claim that space could be 'curved', or when some people tried to build a Euclidean version of relativity, they were not simply wrong. The old idea of space was flat, uniform and unaffected by matter, and Newtonian physics needed that. To move to Einstein's universe, the whole web of concepts, including space, time, matter and force, had to be laid down again. Kuhn gives a similar example from Copernicus: those who thought he was mad to claim the earth moves were not just wrong. Part of what they meant by 'earth' was a fixed position, and Copernicus's innovation changed the meaning of both 'earth' and 'motion'.",
+        "So proponents of rival paradigms work in different worlds, even though they look at the same world. Where one group sees constrained falls, the other sees pendulums. Where one sees solutions as compounds, the other sees mixtures. That is why a law that cannot even be shown to one group may seem obvious to the other. And that is why conversion has to happen all at once, like a gestalt switch, or not at all."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Paradigm change is not a series of small steps proven by logic. It is a switch that has to happen as a whole."
+        }
+      ]
+    },
+    {
+      "heading": "Slow conversion and stubborn elders",
+      "body": [
+        "Scientists often do not convert quickly. Copernicanism gained few converts for almost a century after Copernicus died. Newton's work was not generally accepted, especially on the Continent, for more than half a century after the Principia appeared. Priestley never accepted the oxygen theory, and Kelvin never accepted electromagnetic theory. Even Darwin admitted, at the end of the Origin of Species, that he did not expect to convince experienced naturalists who had long viewed the question from the opposite side. He hoped that younger naturalists would judge it with impartiality.",
+        "Kuhn asks us to reread these facts. Resistance is often taken as proof that scientists cannot admit errors. But in these matters, neither proof nor error is really the issue. Transferring allegiance from one paradigm to another is a conversion that cannot be forced. Long-term resistance, especially from those whose careers belong to the older tradition, is not a violation of scientific standards. It reflects the confidence that normal science needs: the belief that the old paradigm will eventually solve its problems. That same confidence is what makes puzzle-solving possible, and puzzle-solving is what isolates the difficulty from which a new paradigm may emerge."
+      ]
+    },
+    {
+      "heading": "Why resistance is not the same as irrationality",
+      "body": [
+        "Still, saying that resistance is inevitable and legitimate does not mean that no argument matters, or that scientists cannot change their minds. Scientific communities have been converted many times. Often conversion happens despite human weakness, but also because scientists are human. Older and more experienced members may resist indefinitely, but most can be reached in one way or another. Conversions come a few at a time, until the last holdouts die and the whole profession works again under a single paradigm, now a different one.",
+        "A historian may find people, like Priestley, who resisted for longer than was reasonable. But he will not find a point at which resistance becomes illogical or unscientific. At most he might say that someone who keeps resisting after the entire profession has converted has, in effect, stopped being a scientist."
+      ]
+    },
+    {
+      "heading": "What kind of argument works?",
+      "body": [
+        "There is no single answer to the question of how scientists are persuaded. Individuals embrace new paradigms for many reasons at once. Some reasons lie outside science altogether, such as sun worship, which helped make Kepler a Copernican. Some depend on personal history, and even on nationality or the reputation of the innovator or the innovator's teachers. So the question should be reframed: not which arguments convert a particular person, but what kind of community changes as a group.",
+        "One of the most common arguments is the claim that the new paradigm can solve the problems that caused the crisis. This can be very effective when it is legitimate. Copernicus claimed to solve the length of the calendar year, Newton to unite earthly and celestial mechanics, Lavoisier to solve the problems of gas identity and weight relations, and Einstein to make electrodynamics consistent with a revised science of motion. Claims like these work best when the new paradigm is quantitatively more precise than its rival. Kepler's tables, Newton's predictions and quantum successes persuaded many people even when they created other problems."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Have you ever been persuaded by a new method because it simply worked better on a problem you cared about, even though it made other things harder?"
+        }
+      ]
+    },
+    {
+      "heading": "Solving the crisis is not always enough",
+      "body": [
+        "Solving the crisis-provoking problem alone is rarely sufficient, and it cannot always be claimed. Copernicus's theory was no more accurate than Ptolemy's and did not directly improve the calendar. The wave theory of light, at first, was no more successful than its corpuscular rival. Sometimes a new candidate does not help with the crisis at all. Then evidence has to come from other parts of the field. Copernicus predicted that Venus should show phases and that the universe was much larger, and when the telescope confirmed these, many people converted, especially non-astronomers.",
+        "In the wave theory's case, French resistance collapsed when Fresnel showed a bright spot in the centre of a circular shadow, an effect that Poisson had first treated as an absurd consequence of the theory. Such arguments are very persuasive because they have clear shock value. Einstein's theory also gained a triumph when it predicted the already known anomaly in the motion of Mercury's perihelion, even though he had not designed it for that purpose."
+      ]
+    },
+    {
+      "heading": "Aesthetics and faith",
+      "body": [
+        "Arguments based on problem-solving are the ones scientists usually find most convincing. But they are neither individually nor collectively compelling. Other considerations matter too, and they are rarely made fully explicit: a new theory may be called neater, more suitable or simpler. Such aesthetic arguments are less effective in the sciences than in mathematics, and early versions of most new paradigms are crude. But these personal judgements can be decisive, because they draw a few scientists in early, and it is often those few on whom a theory's eventual triumph depends.",
+        "A paradigm debate is really about which paradigm should guide future research on problems that neither side has fully solved. So the choice is made less on past achievement than on future promise. The person who adopts a new paradigm early must often do so against the evidence of past problem-solving. In effect, they must have faith that it will succeed with the big problems, knowing only that the old one has failed on some. Crisis is important because it makes such faith more likely. But crisis alone is not enough. Something must make at least a few people feel that the new candidate is on the right track, and sometimes only personal and inarticulate aesthetic judgements can do this. Einstein's general theory, for example, still attracts many people mainly on aesthetic grounds."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Early converts often choose on faith and taste. Only later do the hard arguments arrive and pile up."
+        }
+      ]
+    },
+    {
+      "heading": "From a few supporters to a new majority",
+      "body": [
+        "This does not mean that new paradigms win through mystical taste alone. Few people abandon a tradition for personal reasons alone, and early adopters are sometimes misled. But if a paradigm is to win, it needs first supporters who develop it to the point where hard arguments can be produced and multiplied. Even then, no single argument decides the matter for everyone. Because scientists are reasonable, one argument or another will persuade many of them, but no single argument can or should persuade all of them.",
+        "What happens is not a single group conversion, but a gradual shift in the distribution of professional allegiances. Competent supporters improve the new candidate, explore its possibilities and show what life would be like inside the community it guides. As the paradigm proves its promise, the number of experiments, instruments, articles and books based on it grows. Eventually only a few elderly holdouts remain."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Paradigm shift (conversion)",
+      "shortDefinition": "The process by which a whole professional community moves from one paradigm to another, usually gradually and not by proof alone.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Crucial experiment",
+      "shortDefinition": "An observation or test that clearly favours one paradigm over its rival, often only recognised after the new paradigm has already been developed.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Aesthetic argument",
+      "shortDefinition": "A reason based on a theory being 'neater' or 'simpler', which can persuade early adopters before hard evidence is available.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Verification as triumph",
+      "shortDefinition": "Kuhn's view that a theory is confirmed when a new paradigm takes over from the old one, not simply when it agrees with some facts.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "What would it take for you to change a view that you have held for twenty years, and how would you know that you had really changed it?"
+}

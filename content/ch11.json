@@ -1,0 +1,96 @@
+{
+  "id": "ch11",
+  "number": 11,
+  "title": "Why revolutions stay hidden",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "Why piling on examples is not enough",
+      "body": [
+        "The examples in this essay could be multiplied endlessly. But most of them were chosen because they are familiar, and familiar examples have usually been seen as additions to knowledge, not as revolutions. Adding more of them would probably have the same effect. To make revolutions visible, one has to understand why they are so easy to miss.",
+        "Kuhn's answer is that scientists and laypeople get much of their picture of creative science from an authority that systematically hides the existence and importance of revolutions. Some of this hiding has real functions. That authority, and the reasons it hides revolutions, is the subject of this chapter."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "The most influential picture of science is the one most likely to hide the revolutions that built it."
+        }
+      ]
+    },
+    {
+      "heading": "Textbooks, popular books and philosophy",
+      "body": [
+        "Kuhn names three sources: textbooks, popular accounts of science, and philosophical works modelled on them. Until recently, these were the main sources of information about science for most people, apart from doing research itself. All three address an already established body of problems, data and theory. All three describe the stable outcome of past revolutions, which is the basis of the current normal science.",
+        "They do not need to tell the true story of how that outcome was reached, and in the case of textbooks there are good reasons why they should be misleading about it. Once a field has a paradigm, its textbooks must be rewritten in whole or in part whenever its language, problems or standards change. Each revolution therefore forces a rewrite, and each rewrite tends to disguise the revolution that produced it. Unless someone has lived through a revolution, their sense of history stretches only as far as the most recent one."
+      ]
+    },
+    {
+      "heading": "Truncated history and borrowed ancestors",
+      "body": [
+        "Textbooks begin by cutting the scientist's sense of his field's past and then offer a substitute. They may contain a little history, in an introduction or in passing references to great figures of the past. These references make students and professionals feel they belong to a long tradition. But the tradition they feel part of is largely one that never existed. Textbooks select only the parts of past work that can be treated as contributions to today's problems. By selection and by distortion, earlier scientists look as if they worked on the same fixed problems, using the same fixed standards, as today's science.",
+        "This is why textbooks and their history have to be rewritten after each revolution, and why science, after each rewrite, seems cumulative again. Scientists are also especially tempted to rewrite history, because their results seem to depend little on their historical context. Dalton's accounts of his own chemical work, for instance, make it look as though he had long been interested in the problems he later solved. In fact, those problems seem to have occurred to him only with their solutions, and then only when his creative work was almost complete."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Think of a subject you were taught at school. Which heroes did you hear about, and which mistakes or abandoned ideas were left out?"
+        }
+      ]
+    },
+    {
+      "heading": "Newton and Galileo, rewritten",
+      "body": [
+        "Newton once wrote that Galileo had found that a constant force of gravity produces motion proportional to the square of time. But Galileo's kinematic theorem only takes that form inside Newton's own dynamical concepts. Galileo's discussion of falling bodies rarely mentions forces at all. By giving Galileo a question that Galileo's own paradigm did not allow, Newton's account hides a small but revolutionary change in which questions scientists asked about motion, and which answers they found acceptable.",
+        "This kind of change, rather than new empirical discoveries, is what drove the transitions from Aristotelian to Galilean and from Galilean to Newtonian dynamics. The textbook habit of presenting science as linear hides exactly the process at the heart of the most important episodes in its history."
+      ]
+    },
+    {
+      "heading": "Textbooks cut history into separate pieces",
+      "body": [
+        "Textbooks present experiments, concepts, laws and theories in a near-separate sequence. For teaching, this is perfectly reasonable. But combined with the unhistorical style of science writing, it produces a strong impression: science has been built up by a series of discoveries and inventions, like bricks added to a building. Scientists have always aimed at the objectives in today's paradigms, and each one has added another fact, concept, law or theory to the common store.",
+        "That is not how a science develops. Many puzzles of today's normal science did not exist until the most recent revolution. Earlier generations had their own problems, instruments and standards of solution. Even the whole network of facts and theories that the textbook paradigm fits to nature has shifted. Is the constancy of chemical composition simply a fact that chemists could have found in any of their earlier worlds? Or is it one element, a very reliable one, in a new fabric of facts and theories that Dalton fitted to the older chemical experience and that changed the experience in the process? The same question can be asked of the constant acceleration of a constant force, which may be a question that only arose within Newtonian theory."
+      ]
+    },
+    {
+      "heading": "Theories and facts emerge together",
+      "body": [
+        "Theories also show this pattern. They do fit facts, but often only because a revolution has turned previously accessible information into facts that did not exist for the earlier paradigm. So theories do not gradually grow to match facts that were always there. They appear together with the facts they fit, as part of a revolutionary reformulation of the older tradition, in which the relation between scientist and nature was not quite the same."
+      ]
+    },
+    {
+      "heading": "The case of the element",
+      "body": [
+        "Almost every chemistry textbook introduces the concept of a chemical element and attributes it to Robert Boyle, whose Sceptical Chymist contains a definition close to today's. Pointing to Boyle tells a beginner that chemistry did not start with modern drugs, and that inventing concepts like this is part of a scientist's job. As a teaching device, this attribution works very well. It also shows how historical errors shape the public image of science.",
+        "Boyle's definition was, according to Kuhn, little more than a restatement of a traditional chemical concept, and Boyle offered it to argue that no such thing as a chemical element exists. So the textbook version of his contribution is quite wrong. The error is small, but it matters, because it builds into the technical structure of the text an image of science as a series of individual inventions. Concepts like element, time, energy, force or particle are often not invented or discovered at all, but are inherited. Verbal definitions by themselves carry little scientific content. Their meaning comes from their links to other concepts, procedures and paradigm applications.",
+        "Boyle and Lavoisier both changed the chemical significance of 'element' in important ways, but neither invented the notion or even changed its verbal definition. Likewise, Einstein did not have to invent or explicitly redefine 'space' and 'time' to give them new meaning. Boyle's historical role was that of a leader in a revolution that changed the relation of 'element' to chemical manipulation and theory, turning it into a tool very different from what it had been. Lavoisier's revolution was needed to give the concept its modern form. Boyle's case shows both the typical process and how a textbook distorts it."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "A textbook can make a concept look as if it was invented once and then simply stayed the same."
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Textbook science",
+      "shortDefinition": "Science presented as a settled body of facts that is rewritten after each revolution, which hides how the field actually changed.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Cumulative history (rewritten history)",
+      "shortDefinition": "A story of science that makes past work look like a steady build-up towards today's knowledge.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Concept inheritance",
+      "shortDefinition": "The way many scientific concepts, like element or force, are carried over from earlier science and changed in meaning, rather than invented.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "Which part of your own knowledge did you learn as a finished fact, and what would it look like if you traced it back to the people who first argued about it?"
+}

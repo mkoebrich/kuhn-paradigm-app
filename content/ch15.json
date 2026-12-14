@@ -1,0 +1,134 @@
+{
+  "id": "ch15",
+  "number": 15,
+  "title": "Postscript (1969), part two: translation, relativism and the nature of science",
+  "sourceNote": "Paraphrased study notes on the 1969 Postscript. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "Seeing is partly interpreting, partly not",
+      "body": [
+        "Imagine two people looking at the same stimulus with very different training. A layperson who sees a vapour trail in a cold winter air sees droplets. A physicist who looks at a cloud chamber sees the tracks of electrons and alpha particles. In both cases the sensation may be similar. But the physicist treats the tracks as signs of particles, a shorter route than the layperson takes. Likewise, a layperson reading a meter sees a needle position, while an experienced scientist sees the value of a current, and, to interpret it, looks at the whole circuit.",
+        "So interpretation starts where perception ends, in literal and metaphorical seeing alike. What perception leaves for interpretation to complete depends heavily on prior experience and training."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Two people can have the same sensation and still see different things, depending on what they were trained to look for."
+        }
+      ]
+    },
+    {
+      "heading": "Incommensurability: why debates do not settle",
+      "body": [
+        "This brings Kuhn back to incommensurability and to revolutionary debates. In debates about successive theories, the two sides see some experimental situations differently. Because they use mostly the same words, they must be attaching some of those words to nature differently. Their communication is therefore only partial. Superiority of one theory over another cannot be proved in the debate. Each side must try to convert the other by persuasion.",
+        "Some critics have read this as saying that incommensurable theories cannot talk to each other at all, that no good reasons can settle a choice, and that some mystical insight must decide. Kuhn says this misreads him. A proof works only when all parties accept the same premises and rules. Once they disagree about what the rules mean or how to apply them, the debate becomes one about premises, and persuasion comes first."
+      ]
+    },
+    {
+      "heading": "Reasons are not the same as rules",
+      "body": [
+        "Familiar reasons for choosing a theory, such as accuracy, simplicity and fruitfulness, still matter. The point is that these reasons work as values, and values can be applied differently by individuals who share them. If two people disagree about how fruitful their theories are, or agree on that but weigh scope differently, neither can be convicted of a mistake, and neither is being unscientific. There is no neutral algorithm that makes every scientist choose the same theory. What matters is the community that makes the decision together. Understanding why science develops as it does does not require tracing each person's biography, though that is fascinating. It requires understanding how a set of shared values interacts with the shared experience of a community, so that most members find the same argument decisive."
+      ]
+    },
+    {
+      "heading": "Changing similarity relations",
+      "body": [
+        "Normal science depends on grouping objects and situations into sets of similarity, learned from exemplars, without asking 'similar in what respect?'. A central part of any revolution is that some of these groupings change. Sun, moon, Mars and Earth were grouped differently before and after Copernicus. Free fall, pendular motion and planetary motion were grouped differently before and after Galileo. Salts, alloys and mixtures of sulphur and iron were grouped differently before and after Dalton. Often the names of the sets stay the same, while the membership shifts. Moving metals from the set of compounds to the set of elements helped produce new theories of combustion and acidity.",
+        "When such redistributions happen, two people who used to discuss a subject with full understanding may suddenly respond to the same stimulus with incompatible descriptions. The difficulties appear first in communication, but they cannot be solved simply by fixing the definitions of troubled words. Those words were learned partly through applying exemplars, so people cannot just agree to use 'element' or 'planet' in a neutral way that both accept."
+      ]
+    },
+    {
+      "heading": "Becoming a translator",
+      "body": [
+        "People who face such breakdowns still have something to work with. Their sensory apparatus is similar, and they share a history and most of their everyday world and language. Using this shared base, they can recognise each other as members of different language communities, and become translators. They can study the terms that are harmless within each group but cause trouble between groups, then use shared everyday vocabulary to work out what the other would say in response to a particular stimulus. If they avoid explaining the other's behaviour as error or madness, they can become good predictors of each other's behaviour. That is what a historian of science does, or should do, with outdated theories."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Think of a time you had to translate between two groups that used the same words differently, such as two departments at work. What did you have to learn about the other side's way of seeing?"
+        }
+      ]
+    },
+    {
+      "heading": "Translation is not conversion",
+      "body": [
+        "Because translation lets people experience something of each other's strengths and weaknesses, it can be a powerful tool for persuasion and conversion. But persuasion does not always succeed, and success does not always bring conversion. Persuasion means convincing someone that your view is superior and should replace theirs. Often this happens without translation, but then many of the other group's explanations stay opaque. Each community can usually produce a few concrete results that both groups describe in the same way, even if the other group cannot yet explain them in its own terms. If the new viewpoint keeps producing such results, many people will be convinced, especially newcomers who have not yet acquired a group's special vocabulary and commitments.",
+        "Arguments expressed in shared vocabulary are rarely decisive until late. Established members often need the longer comparisons that translation allows. Such translation is often long and complicated, and most people find it threatening. Arguments and counter-arguments are always available, and no rule says where to draw the line. But as argument piles on argument and challenge meets challenge, only stubbornness can keep resistance going."
+      ]
+    },
+    {
+      "heading": "Going native",
+      "body": [
+        "Translating a theory into your own language is not the same as making it yours. You have to come to think and work inside it. That shift is not a decision you can simply make, however good your reasons. Often you find that the shift has already happened, that you have moved into the new language without choosing to. Or, like some people who met relativity or quantum mechanics in mid-career, you may be fully convinced of the new view yet unable to feel at home in the world it helps to shape. You can use the new theory, but only as a foreigner whose work depends on native speakers, because you lack the mental habits that future members will learn in school.",
+        "The gestalt-like conversion experience therefore remains at the heart of revolution. Good reasons and successful translation create motives and a climate in which conversion is more likely. But neither reasons nor translation is conversion itself, and that is the process Kuhn wants to explain."
+      ]
+    },
+    {
+      "heading": "Is this relativism?",
+      "body": [
+        "Critics have called Kuhn's view relativistic, especially the final section of the book. The idea is that proponents of different theories are like members of different language-culture groups, so both may be right in some sense. Kuhn says this misunderstands what puzzle-solving means in the sciences. Practitioners of the developed sciences are, at heart, puzzle-solvers. The demonstrated ability to set up and solve puzzles that nature presents is the main criterion, when values conflict, for most members of a scientific group. Like any value, this ability can be applied in different ways, but a community that ranks it highest will behave very differently from one that does not.",
+        "Imagine a tree of scientific specialties growing from common origins. A line drawn from the trunk to the tip of a branch traces theories linked by descent. For two theories far enough from their origin, it should be possible to list criteria that let an uncommitted observer always tell the earlier from the later. The most useful criteria would be accuracy of prediction, especially quantitative prediction, the balance between esoteric and everyday subject matter, and the number of different problems solved. If such lists can be completed, scientific development is unidirectional and irreversible, like biological evolution. Later theories are better than earlier ones at solving puzzles in the often very different environments to which they apply. That is not relativism, and it shows that Kuhn really does believe in scientific progress."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Kuhn's progress means better puzzle-solving, not closer approach to a final picture of what is really there."
+        }
+      ]
+    },
+    {
+      "heading": "Why 'really there' is the wrong target",
+      "body": [
+        "Ordinary notions of progress assume that a theory is better not only as a tool for solving puzzles but also because it represents nature more accurately. Many people say that theories grow ever closer to the truth. But such phrases refer to the match between a theory's entities and what is 'really there', rather than to the puzzle-solutions and predictions a theory gives.",
+        "Kuhn thinks there is no theory-independent way to rebuild the phrase 'really there', so the idea of a match between a theory's ontology and reality seems illusory in principle. As a historian he also doubts that the succession of theories shows a coherent direction in ontology. Newtonian mechanics improves on Aristotle's, and Einstein's improves on Newton's, as tools for solving puzzles. But in some respects, Einstein's general relativity is closer to Aristotle's view of the universe than Newton's is. That is not a relativist position, Kuhn argues, because a relativist loses nothing needed to explain the nature and development of the sciences."
+      ]
+    },
+    {
+      "heading": "Descriptions that become norms",
+      "body": [
+        "Some readers noticed that the book moves back and forth between describing science and saying how scientists ought to behave. Critics say this confuses 'is' with 'ought', breaking the old rule that facts alone cannot imply values. Kuhn answers that the rule is no longer applied everywhere, and that many philosophers have found contexts in which description and evaluation are mixed.",
+        "Any theory about science has consequences for how scientists should work if their enterprise is to succeed. That gives a basis for repeated 'oughts'. The reverse is also true: scientists, whose methods were developed and selected for success, really do behave the way the theory says they should. So Kuhn's descriptive generalisations are evidence for his theory, because they follow from it. Other views of science would have to treat the same behaviour as anomalous. This circularity is not vicious, since the theory has consequences beyond the observations it started from."
+      ]
+    },
+    {
+      "heading": "Using the book beyond science",
+      "body": [
+        "Many readers enjoyed the book less for its account of science than because they thought its ideas apply to other fields. Kuhn does not object, but he is puzzled. The idea of tradition-bound periods broken by non-cumulative change is not his invention. Historians of literature, music and the arts, and of political development, have long described their subjects this way. Periodising by revolutionary changes in style, taste and institutions is a standard tool in those fields. Kuhn's originality lay in applying these ideas to the sciences, which had been widely thought to develop differently.",
+        "But the book also wanted to make a different point: science may resemble other fields more than people think, and yet it is also strikingly different. Once a field has matured, it makes progress in a way that most other fields do not. Scientific communities have few competing schools, they are their own audience and judges, and their education, goals and value systems set them apart. The book tries to start explaining those differences. A fuller understanding will depend on answering questions like how one joins a community, how members are trained, what goals they share, how much deviation they tolerate, and how they control unacceptable aberrations. Scientific knowledge, like language, is a shared property of a group, or it is nothing at all. To understand it we need to understand the groups that create and use it."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Which of the book's ideas would you test on your own field first? Where do you expect the pattern to fit, and where would it break?"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Incommensurability (revisited)",
+      "shortDefinition": "The partial communication between groups who attach the same words to nature differently, so debates about theories cannot be settled by proof alone.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Translation (between communities)",
+      "shortDefinition": "The process of learning another group's language well enough to predict its behaviour and describe its world, which can lead to persuasion but not always to conversion.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Puzzle-solving as criterion",
+      "shortDefinition": "The ability to set up and solve puzzles that nature presents, which Kuhn treats as the main value for judging progress within the sciences.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Ontology",
+      "shortDefinition": "The set of entities a theory says exist; Kuhn doubts that later theories consistently get closer to the 'real' ontology of nature.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "If you had to explain to an outsider why your field has agreed-on answers, would your explanation be about the facts, the community, or the training?"
+}

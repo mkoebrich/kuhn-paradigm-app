@@ -1,0 +1,145 @@
+{
+  "id": "ch09",
+  "number": 9,
+  "title": "The nature and necessity of scientific revolutions",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "What is a revolution in science?",
+      "body": [
+        "Earlier chapters described scientific revolutions as non-cumulative episodes in which an older paradigm is replaced, fully or partly, by an incompatible new one. This chapter asks a further question: why call such a change a revolution at all? Political and scientific development differ in almost every way, so what justifies the comparison?",
+        "The first answer is a shared pattern. Political revolutions begin when a growing number of people, often within one segment of society, feel that existing institutions no longer cope with the problems they have helped create. Scientific revolutions begin in a similar way. A narrow group of scientists comes to feel that an existing paradigm no longer works well for exploring part of nature that the paradigm itself had opened up. In both cases, the sense of malfunction is a precondition for revolution."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "In politics and in science, revolution starts when a system stops working for the people who depend on it."
+        }
+      ]
+    },
+    {
+      "heading": "Small revolutions count too",
+      "body": [
+        "The comparison holds not only for the big changes linked to Copernicus or Lavoisier, but also for smaller ones, such as the discovery of oxygen or X-rays. Whether a change feels revolutionary depends on who is looking. Outsiders may see it as a normal part of development, the way an observer far away might see a political upheaval as one event among many.",
+        "For astronomers, X-rays could be filed away as one more addition to knowledge, because their paradigms were not touched by them. For physicists working on radiation theory and cathode-ray tubes, the same rays broke one paradigm while building another. That is why such discoveries could only come through something first going wrong with normal research."
+      ]
+    },
+    {
+      "heading": "A deeper parallel: institutions that forbid their own change",
+      "body": [
+        "There is a second, more basic parallel. Political revolutions try to change institutions in ways that those very institutions forbid. Success therefore requires giving up one set of institutions before another is in place. During that gap, society is not fully governed by any institutions at all.",
+        "The same happens with paradigms. Individuals grow estranged from the old framework and act more and more eccentrically. As the crisis deepens, some propose concrete plans for a new framework. Society splits into camps, one defending the old structure and the other trying to build a new one. Once that polarisation is complete, political recourse fails. The rivals have no shared standard by which to judge their differences, so they must fall back on mass persuasion, and sometimes force."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Think of a debate you lost because you and the other person did not agree on what counted as evidence. What would have settled it?"
+        }
+      ]
+    },
+    {
+      "heading": "Paradigm choice is a choice between ways of life",
+      "body": [
+        "Kuhn argues that choosing between paradigms is like choosing between incompatible modes of community life. Such a choice cannot be made by the ordinary procedures of normal science, because those procedures depend on the paradigm that is itself under dispute. When paradigms argue for themselves, each uses its own rules to defend itself. The argument becomes circular.",
+        "A circular argument is not automatically wrong or useless. A defender of a new paradigm can show clearly what doing science in that paradigm looks like, and this can be very persuasive. But persuasion is all it can achieve. It cannot force agreement on people who refuse to step into the circle. As in politics, there is no standard above the assent of the relevant community. To understand how revolutions happen, one must study not only nature and logic, but also the methods of persuasion that work inside the special group of scientists."
+      ]
+    },
+    {
+      "heading": "Why the new paradigm rejects the old one",
+      "body": [
+        "Why can a choice between paradigms never be settled by logic and experiment alone? Because successive paradigms often do not just disagree about facts. They also differ about what counts as a problem, what counts as a solution, and what standards a solution must meet. Some old problems get handed to another science or declared unscientific. Problems once ignored can become models of real achievement.",
+        "Take Newton's work. Before Newton, the new science of the seventeenth century had rejected explanations based on the essences of material bodies. Afterwards, the whole range of sensory qualities, from colour and taste to weight, was to be explained by the size, shape, position and motion of tiny particles. Other qualities were treated as occult, and therefore out of bounds. Molière had poked fun at a doctor who explained an opium effect by its power to make people sleep. Later scientists preferred to say that the round particles of opium soothed the nerves they touched.",
+        "Newton's own theory then created a new problem. Gravity, understood as an innate attraction between every pair of particles, looked like the very sort of occult quality the corpuscularians had rejected. Many scientists tried to explain gravity mechanically, and some rejected Newton for failing to do so. In the end, neither route won. By the mid-eighteenth century most scientists accepted that gravity was innate, which was a return to a kind of scholastic standard. Innate attractions and repulsions joined size, shape, position and motion as basic properties of matter."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "A paradigm does not only answer questions. It decides which questions are allowed to be asked at all."
+        }
+      ]
+    },
+    {
+      "heading": "Old science does not always stay old",
+      "body": [
+        "Changes in standards are not always a step forward. Electricians once spoke of the attractive 'virtue' of the electric fluid without being mocked, as Molière's doctor had been. Once electrical action at a distance became a subject of study, induction effects could be recognised, which led to a new Newtonian paradigm for electricity. The same supra-mechanical view of nature helped create the large eighteenth-century literature on chemical affinities. Without it, Dalton's later work would be hard to understand.",
+        "Similar shifts happened in chemistry and optics. Before Lavoisier, chemists aimed to explain qualities like acidity and metallic character using a few basic principles, such as phlogiston. Lavoisier removed those principles, which cost chemistry some explanatory power. To make up for it, chemists had to accept that failing to explain every quality of a compound was no longer a charge against a chemical theory.",
+        "Maxwell's electromagnetic theory is another case. Maxwell himself did not provide a mechanical medium for light waves, and that made the older ether programme harder to continue. The theory was first rejected for this reason. As it became a paradigm, scientists slowly stopped thinking that a mechanical ether had to be specified. Speaking of an electrical 'displacement' without naming what was displaced became acceptable. This shift also helped pave the way for relativity."
+      ]
+    },
+    {
+      "heading": "The pendulum swings both ways",
+      "body": [
+        "Some historians have argued that science steadily becomes more mature in its standards. Kuhn disagrees. The attempt to explain gravity was not an intrinsically illegitimate problem, and the objections to innate forces were not unscientific in any pejorative sense. There are no external standards that could show one set of problems to be superior to another. What happened was simply a change required by the adoption of a new paradigm.",
+        "The changes can also reverse. Einstein's success in explaining gravitational attraction returned physics, in this respect, to problems and canons more like those of Newton's predecessors. Quantum mechanics reversed the prohibition on explaining qualities that began with the chemical revolution. Chemists now explain colour and physical state with great success. Contemporary physics even treats space as having properties somewhat like those once given to the ether. Someday we may again speak of an electric displacement in a new sense."
+      ]
+    },
+    {
+      "heading": "Paradigms shape the map and the directions",
+      "body": [
+        "So far, paradigms have been described mainly as maps: they tell scientists what entities exist and how they behave. Such a map is essential, because nature is too complex to explore at random. But paradigms also give directions for making the map. Learning a paradigm means acquiring theory, methods and standards together. So when paradigms change, the criteria for judging both problems and solutions shift too.",
+        "This explains why choices between competing paradigms cannot always be resolved by the criteria of normal science. Two schools may disagree about what counts as a problem and what counts as a solution. Then they will talk past each other. Each paradigm will look good by its own standards and fall short by the standards of its rival. Debates also involve questions of value: which problems is it more important to have solved? Those questions cannot be answered by normal science, which is why paradigm debates can become revolutionary."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Which school or method in your own field would you have trouble explaining to someone trained in a completely different way?"
+        }
+      ]
+    },
+    {
+      "heading": "Can new theories ever be simply added?",
+      "body": [
+        "Imagine science developing in a perfectly cumulative way. A new discovery would only reveal order where nothing had been known before. A new theory would fill a gap in knowledge without conflicting with older ones. Some theories do seem to relate this way: energy conservation links mechanics, chemistry, electricity, optics and heat without changing any of them much.",
+        "But history offers little evidence that this is the usual pattern. Energy conservation itself emerged from a crisis, in which Newtonian dynamics clashed with recent consequences of the caloric theory of heat. Only after caloric had been rejected could energy conservation become part of science. Cumulative acquisition of unexpected novelty is almost non-existent. Normal science is cumulative, but it succeeds by choosing problems close to what is already known. Real novelty appears only when expectations fail, and the failure often has to be large to be noticed."
+      ]
+    },
+    {
+      "heading": "Why positivism cannot save the cumulative picture",
+      "body": [
+        "In earlier decades, one could have argued that revolutions are necessary without fuss. Today that argument is harder. A widely held view, which grew out of early logical positivism, says that an accepted theory is restricted so that it cannot conflict with later theories making predictions about the same phenomena. The clearest case is the relation between Einstein's dynamics and the older equations that descend from Newton's Principia.",
+        "Kuhn's answer is that the derivation of Newton's laws from Einstein's is less solid than it looks. The symbols still stand for quantities, but they no longer refer to the same physical things. Newtonian mass is conserved, while Einsteinian mass can be turned into energy. Only at low speeds may the two be measured in the same way, and even then they are not the same concept. Showing that Newton's laws work as an approximation explains why they seemed right. It does not show that Newton's laws were derived from Einstein's.",
+        "Moving from Newton to Einstein changed the fundamental structural elements that make up the universe. The change was not just a change of formulas. That is why the transition is one of the clearest examples of a scientific revolution as a displacement of the conceptual network through which scientists view the world."
+      ]
+    },
+    {
+      "heading": "Why revolutions must be destructive",
+      "body": [
+        "Most of the apparent differences between a discarded theory and its successor are real. A theory that has been replaced can be shown as a special case of its successor, but only after being rebuilt for the purpose. And even then, the reconstructed version can usually only restate what is already known. That restatement has value for its economy, but it cannot guide future research.",
+        "Kuhn therefore treats the differences between successive paradigms as necessary and irreconcilable. Some differences concern what the universe contains and how it behaves. Others are deeper: paradigms also shape the science that produced them, deciding what problems, methods and standards a mature community accepts. After a revolution, some old problems may be declared unscientific, while formerly unthinkable problems become archetypes of success. The result is a tradition that is often not just incompatible with its predecessor, but incommensurable with it."
+      ]
+    },
+    {
+      "heading": "A worked example: Newton and the occult",
+      "body": [
+        "Newton's laws of motion are less a product of new experiments than a reinterpretation of familiar observations in terms of the motions and collisions of tiny neutral particles. Descartes raised the problem of collisions, and Huygens, Wren and Wallis developed it further. Newton placed their results into his laws, where the equal action and reaction of the third law describe the changes of motion in a collision. In this way, the corpuscular paradigm created both a new problem and a large part of its solution."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Incommensurability",
+      "shortDefinition": "The idea that successive paradigms cannot be fully translated into one shared language, so their concepts and standards do not line up cleanly.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Circular argument (in paradigm debates)",
+      "shortDefinition": "Each side defends its paradigm using the paradigm's own standards, so the argument can persuade but cannot force agreement.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Occult quality",
+      "shortDefinition": "A property that was once explained by hidden or unexplained forces, and that the mechanical view of the seventeenth century rejected.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Cumulative development",
+      "shortDefinition": "The view that science only adds to what is known, never discarding earlier results, which Kuhn challenges.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "If the people who defended the old paradigm were not stupid, what would have to be true for them to keep defending it for so long?"
+}
