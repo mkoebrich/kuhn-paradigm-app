@@ -1,0 +1,131 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "title": "Normal science as puzzle-solving",
+  "sourceNote": "Paraphrased study notes. Not a quotation of the book.",
+  "sections": [
+    {
+      "heading": "Few surprises in normal research",
+      "body": [
+        "A striking feature of normal research is how seldom it produces major novelties. Sometimes almost everything about the result is known in advance, and only a small detail remains open. Even where a range of results is possible, the expected range is always small compared with what a researcher could imagine.",
+        "If the result does not fall in the expected range, the usual conclusion is not that nature has surprised us. The usual conclusion is that the research failed, and that the failure lies with the scientist.",
+        "This explains why results that do not fit the expected range are often ignored at first. They cannot be used to improve the paradigm, so they remain isolated facts with no clear place in the field."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "In normal research, a result that surprises is often treated as a mistake in the experiment, not as a discovery."
+        }
+      ]
+    },
+    {
+      "heading": "Why do scientists keep going?",
+      "body": [
+        "If normal science is not about big surprises, why do scientists devote years to it? Part of the answer is that results add to the scope and precision of an existing paradigm. But this does not fully explain the enthusiasm.",
+        "Few people spend years building a better instrument or improving a known calculation because the data are important. Routine repetitions of existing procedures are often looked down on. The fascination lies in the way to the expected result. Even when the outcome is predictable, reaching it is far from certain.",
+        "Reaching a predictable result in a new way takes instrumental skill, conceptual clarity and mathematical ability. The scientist who succeeds has proved to be an expert puzzle-solver. Meeting the challenge is an important part of what drives him."
+      ]
+    },
+    {
+      "heading": "What is a puzzle?",
+      "body": [
+        "Kuhn uses the word puzzle in a specific sense. A puzzle is a problem that tests skill and ingenuity, and that has a solution. Crossword puzzles and jigsaw puzzles are the ordinary examples.",
+        "Such a problem does not have to be important. A real cure for cancer or a lasting peace is an important problem, but it is often not a puzzle at all, because nobody knows whether a solution exists. Intrinsic value is therefore not what makes a puzzle. What matters is that a solution is assured.",
+        "A jigsaw puzzle with pieces picked at random from two different boxes cannot test skill, because it may have no solution at all. In that sense it is not a puzzle."
+      ],
+      "callouts": [
+        {
+          "type": "word to know",
+          "text": "Puzzle: a problem that is guaranteed to have a solution and tests the skill of the person solving it."
+        }
+      ]
+    },
+    {
+      "heading": "Rules make a puzzle a puzzle",
+      "body": [
+        "A puzzle needs more than a solution. It also needs rules that restrict what counts as an acceptable answer and which steps may be used to reach it.",
+        "Think about a jigsaw. Making a picture with the pieces is not enough. The pieces must all be used, their plain sides must face down, and they must fit without forcing. The solution must follow these rules, or it is no solution at all. Crosswords, riddles and chess problems have similar restrictions.",
+        "Kuhn argues that the problems of normal science work in a similar way. If we take the word rule more loosely, to mean an accepted view or preconception, then the problems of a research tradition show the same features."
+      ],
+      "callouts": [
+        {
+          "type": "think about it",
+          "text": "Can you name a rule in your own work that would count as a puzzle rule in this sense?"
+        }
+      ]
+    },
+    {
+      "heading": "Example: measuring wavelengths",
+      "body": [
+        "Imagine a scientist who builds an instrument to measure the wavelength of light. He cannot simply attach numbers to spectral lines. He must show, using the established body of optical theory, that the numbers his instrument produces really are wavelengths.",
+        "If some vagueness remains in the theory, or some part of the apparatus is not understood, his colleagues may decide he has measured nothing. Electron scattering is a historical case. The patterns were first observed without any meaning. Only after they were linked to a theory of matter as wave-like did they become measurements. Even then, the apparatus had to be redesigned before the results could be connected clearly to the theory.",
+        "Until these conditions were met, the problem was not solved. The puzzle, in other words, has to be fitted to the rules before it counts."
+      ]
+    },
+    {
+      "heading": "Example: the motion of the moon",
+      "body": [
+        "Theoretical problems are bound by similar limits. Through most of the eighteenth century, scientists who tried to derive the motion of the moon from Newton's laws and his law of gravitation kept failing.",
+        "Some proposed replacing the inverse square law with another law, one that deviated from it at short distances. But this would have changed the paradigm itself. It would have meant defining a new puzzle instead of solving the old one. So scientists kept the rules until one of them, in 1750, found how the problem could be solved within them.",
+        "The lesson is that only a change in the rules of the game could offer another option. Within a tradition, the rules are part of what makes a problem solvable."
+      ]
+    },
+    {
+      "heading": "Four kinds of commitment",
+      "body": [
+        "The study of normal research traditions shows many rules. They reveal what scientists take for granted. Kuhn groups them into several levels, from the most binding to the most specific.",
+        "The most binding are the explicit laws, concepts and theories. Newton's laws were this kind of rule for much of the eighteenth and nineteenth centuries. They defined what counted as matter, which forces acted between particles, and which questions were worth asking. The law of fixed proportions played a similar role in chemistry, setting the problem of atomic weights and limiting what counted as an acceptable analysis.",
+        "Below this level are commitments to favoured instruments and to the way they may be used. A change in attitude towards fire in chemical analysis, for example, shaped much of seventeenth-century chemistry. Instrumental habits can last just as long as theories do.",
+        "Above these are broader metaphysical and methodological commitments. After about 1630, many physical scientists assumed that the universe was made of tiny corpuscles, and that all natural phenomena had to be explained through their shape, size, motion and interaction. This view told scientists what kinds of things exist and what a good explanation must look like. It also suggested which chemical changes to study, for example the rearrangement of corpuscles behind every reaction.",
+        "At the most general level, a scientist must want to understand the world and to make its ordering more precise. He must examine some part of nature closely and treat any unexplained disorder as a challenge to improve his methods or his theory."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Commitments run from explicit laws to instruments, then to metaphysical beliefs and finally to the basic wish to understand."
+        }
+      ]
+    },
+    {
+      "heading": "Why the puzzle metaphor is useful, and where it misleads",
+      "body": [
+        "The network of commitments explains the puzzle metaphor. The rules tell the practitioner what the world and his science are like. He can therefore focus on the detailed problems left over, with confidence that a solution exists. What challenges him personally is how to bring that remaining puzzle to an end.",
+        "But the metaphor can also mislead. All the practitioners of a specialty share certain rules, yet those rules do not capture everything they have in common. Normal science is strongly determined, but not fully determined by rules.",
+        "That is why Kuhn introduced shared paradigms, not shared rules, as the source of coherence in a research tradition. Rules, he suggests, come out of paradigms. Yet a paradigm can guide research even where no complete set of rules exists."
+      ],
+      "callouts": [
+        {
+          "type": "key idea",
+          "text": "Rules can be found after the fact. A paradigm works before anyone has written the rules down."
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Puzzle",
+      "shortDefinition": "A problem that has a guaranteed solution and tests the skill of the person who solves it.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Puzzle-solver",
+      "shortDefinition": "A scientist whose skill shows in solving difficult but solvable problems within a paradigm.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Commitments",
+      "shortDefinition": "The conceptual, theoretical, instrumental and methodological assumptions a community takes for granted.",
+      "today": "",
+      "notes": ""
+    },
+    {
+      "term": "Paradigm vs. rules",
+      "shortDefinition": "Paradigms guide research even when no complete set of explicit rules has been written down.",
+      "today": "",
+      "notes": ""
+    }
+  ],
+  "reflection": "Which of your own tasks is a puzzle in Kuhn's sense: solvable, with clear rules? Which is not?"
+}
