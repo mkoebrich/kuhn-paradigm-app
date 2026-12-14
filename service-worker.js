@@ -1,0 +1,53 @@
+/* Kuhn Paradigm service worker: precaches every app file for offline use.
+   IMPORTANT: bump CACHE_VERSION on every change to any cached file. */
+var CACHE_VERSION = 1;
+var CACHE_NAME = 'kuhn-paradigm-v' + CACHE_VERSION;
+
+var FILES = [
+  './',
+  'index.html',
+  'css/style.css',
+  'js/app.js',
+  'manifest.webmanifest',
+  'icons/icon.svg',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'icons/icon-maskable-512.png',
+  'content/ch-intro.json',
+  'content/ch00.json', 'content/ch01.json', 'content/ch02.json', 'content/ch03.json',
+  'content/ch04.json', 'content/ch05.json', 'content/ch06.json', 'content/ch07.json',
+  'content/ch08.json', 'content/ch09.json', 'content/ch10.json', 'content/ch11.json',
+  'content/ch12.json', 'content/ch13.json', 'content/ch14.json', 'content/ch15.json'
+];
+
+self.addEventListener('install', function (event) {
+  event.waitUntil(
+    caches.open(CACHE_NAME).then(function (cache) { return cache.addAll(FILES); })
+      .then(function () { return self.skipWaiting(); })
+  );
+});
+
+self.addEventListener('activate', function (event) {
+  event.waitUntil(
+    caches.keys().then(function (keys) {
+      return Promise.all(keys.filter(function (k) { return k.indexOf('kuhn-paradigm-') === 0 && k !== CACHE_NAME; })
+        .map(function (k) { return caches.delete(k); }));
+    }).then(function () { return self.clients.claim(); })
+  );
+});
+
+self.addEventListener('fetch', function (event) {
+  var req = event.request;
+  if (req.method !== 'GET') return;
+  var url = new URL(req.url);
+  if (url.origin !== self.location.origin) return; // external source links are not cached
+  event.respondWith(
+    caches.match(req, { ignoreSearch: true }).then(function (hit) {
+      if (hit) return hit;
+      return fetch(req).catch(function () {
+        if (req.mode === 'navigate') return caches.match('index.html');
+        return new Response('Offline', { status: 503, statusText: 'Offline' });
+      });
+    })
+  );
+});
