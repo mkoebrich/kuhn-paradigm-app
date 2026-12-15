@@ -37,7 +37,8 @@ Reading order: `ch-intro.json` (intro), then `ch00.json` … `ch15.json`.
 - Back / Next on every page; contents page with read and bookmark status.
 - Section cards with callouts (`key idea`, `think about it`, `word to know`) each with its own colour and label.
 - Collapsible concepts. Empty `today` / `notes` fields are hidden; `notes` is a ` | `-separated list of URLs shown as a link list.
-- A reflection question per chapter with a notes field (autosaved).
+- Header icons: home (contents), key concepts, settings.
+- Key concepts page: every concept of every chapter, sortable A–Z or in book order, with a link back to its chapter.
 - Section bookmarks and a manual "Mark as read" button.
 - Settings: theme (automatic, light or dark), text size, export, delete all data.
 - No quiz, no timer, no animation.
@@ -88,7 +89,7 @@ into the cultural-studies app (the importer is not part of this repo).
 | `chapters` | array | All 17 chapters in reading order, including ones without data |
 | `chapters[].id` | string | `intro`, `ch00` … `ch15` (stable key) |
 | `chapters[].title` | string | Chapter title in English |
-| `chapters[].notes` | string | Reflection notes; `""` if empty |
+| `chapters[].notes` | string | Free-text notes; `""` if empty. The app no longer has a notes field, so this is only filled from notes saved by an earlier version |
 | `chapters[].bookmarks` | array | Bookmarked sections: `index` (0-based position in the chapter's `sections`) and `heading`; `[]` if none |
 | `chapters[].read` | boolean | Marked as read |
 
