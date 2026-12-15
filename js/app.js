@@ -361,6 +361,11 @@
       } })]), rs
     ]));
 
+    mainEl.appendChild(el('section', { class: 'setting' }, [
+      el('h2', { text: 'About' }),
+      el('p', { text: 'Kuhn Paradigm · version ' + (typeof APP_VERSION !== 'undefined' ? APP_VERSION : '?') })
+    ]));
+
     pager({ href: '#/', text: '← Back', aria: 'Back to contents' }, { href: chapterHash(continueId()), text: 'Next →', aria: 'Continue reading' }, null);
   }
 

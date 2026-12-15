@@ -1,12 +1,13 @@
 /* Kuhn Paradigm service worker: precaches every app file for offline use.
-   IMPORTANT: bump CACHE_VERSION on every change to any cached file. */
-var CACHE_VERSION = 5;
-var CACHE_NAME = 'kuhn-paradigm-v' + CACHE_VERSION;
+   IMPORTANT: bump APP_VERSION in js/version.js on every change to any cached file. */
+importScripts('js/version.js');
+var CACHE_NAME = 'kuhn-paradigm-v' + APP_VERSION;
 
 var FILES = [
   './',
   'index.html',
   'css/style.css',
+  'js/version.js',
   'js/app.js',
   'manifest.webmanifest',
   'icons/icon.svg',

@@ -24,6 +24,7 @@ On iPhone: open the hosted URL in Safari, then Share → *Add to Home Screen*.
 | --- | --- |
 | `index.html` | App shell |
 | `css/style.css` | Styles (plum and gold, light/dark, four text sizes) |
+| `js/version.js` | App version (`APP_VERSION`): names the cache and is shown in Settings |
 | `js/app.js` | Router, rendering, storage |
 | `service-worker.js` | Precaches all files for offline use |
 | `manifest.webmanifest` | PWA manifest |
@@ -50,9 +51,10 @@ Everything is kept in `localStorage` under the key `kuhn-paradigm.v1`
 
 ## Updating the offline cache
 
-The service worker cache is named `kuhn-paradigm-v<N>`. **Increase `CACHE_VERSION`
-in `service-worker.js` whenever any cached file changes**, and add new files to its
-`FILES` list. Old caches are deleted on activation.
+The service worker cache is named `kuhn-paradigm-v<N>`, where `N` is `APP_VERSION` in `js/version.js`.
+**Increase `APP_VERSION` whenever any cached file changes**, and add new files to the `FILES` list in
+`service-worker.js`. Old caches are deleted on activation. The version is also shown under
+Settings → About, so you can see which version a device is running.
 
 ## Not included (yet)
 
