@@ -2,9 +2,7 @@
 (function () {
   'use strict';
 
-  var APP_ID = 'kuhn-paradigm-app';
-  var SCHEMA_VERSION = 1;
-  var STORE_KEY = 'kuhn-paradigm.v1';
+    var STORE_KEY = 'kuhn-paradigm.v1';
 
   // Reading order: intro, then ch00 … ch15. (The intro file is content/ch-intro.json.)
   var FILES = ['ch-intro.json', 'ch00.json', 'ch01.json', 'ch02.json', 'ch03.json', 'ch04.json',
@@ -162,7 +160,6 @@
       var st = [];
       if (isRead(c.id)) st.push('✓ read');
       if (bm) st.push('★ ' + bm);
-      if (str(state.notes[c.id])) st.push('✎ note');
       ul.appendChild(el('li', { class: isRead(c.id) ? 'read' : '' }, [
         el('a', { href: chapterHash(c.id) }, [
           el('span', { class: 'num', text: shortLabel(c) }),
@@ -330,50 +327,6 @@
     pager({ href: '#/', text: '← Back', aria: 'Back to contents' }, { href: chapterHash(continueId()), text: 'Next →', aria: 'Continue reading' }, null);
   }
 
-  /* ---------- export ---------- */
-  function buildExport() {
-    return {
-      app: APP_ID,
-      version: SCHEMA_VERSION,
-      exportedAt: new Date().toISOString(),
-      chapters: chapters.map(function (c) {
-        var secs = Array.isArray(c.sections) ? c.sections : [];
-        return {
-          id: c.id,
-          title: c.title,
-          notes: typeof state.notes[c.id] === 'string' ? state.notes[c.id] : '',
-          bookmarks: bookmarksOf(c.id).filter(function (i) { return secs[i]; })
-            .map(function (i) { return { index: i, heading: str(secs[i].heading) }; }),
-          read: isRead(c.id)
-        };
-      })
-    };
-  }
-  function buildText() {
-    var d = buildExport();
-    var out = ['Kuhn Paradigm — my notes', 'Exported: ' + d.exportedAt, ''];
-    var any = false;
-    d.chapters.forEach(function (c) {
-      if (!c.notes.trim() && !c.bookmarks.length) return;
-      any = true;
-      out.push('=== ' + c.title + ' ===');
-      if (c.read) out.push('[read]');
-      if (c.bookmarks.length) out.push('Bookmarks: ' + c.bookmarks.map(function (b) { return b.heading; }).join('; '));
-      if (c.notes.trim()) { out.push(''); out.push(c.notes.trim()); }
-      out.push('');
-    });
-    if (!any) out.push('(No notes or bookmarks yet.)');
-    return out.join('\n');
-  }
-  function download(name, mime, text) {
-    var blob = new Blob([text], { type: mime + ';charset=utf-8' });
-    var url = URL.createObjectURL(blob);
-    var a = el('a', { href: url, download: name });
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
-  }
-  function stamp() { return new Date().toISOString().slice(0, 10); }
-
   /* ---------- settings ---------- */
   function renderSettings() {
     mainEl.appendChild(el('h1', { text: 'Settings' }));
@@ -397,27 +350,12 @@
       el('p', { class: 'preview', text: 'Normal science is research firmly based on past achievements. This is how your text looks.' })
     ]));
 
-    var status = el('p', { class: 'hint', role: 'status', text: '' });
-    mainEl.appendChild(el('section', { class: 'setting' }, [
-      el('h2', { text: 'Export' }),
-      el('p', { text: 'Download your notes, bookmarks and reading progress.' }),
-      el('div', { class: 'row' }, [
-        el('button', { type: 'button', text: 'Export notes (.txt)', onclick: function () {
-          download('kuhn-notes-' + stamp() + '.txt', 'text/plain', buildText()); status.textContent = 'Downloaded .txt file.';
-        } }),
-        el('button', { type: 'button', text: 'Export data (.json)', onclick: function () {
-          download('kuhn-export-' + stamp() + '.json', 'application/json', JSON.stringify(buildExport(), null, 2)); status.textContent = 'Downloaded .json file.';
-        } })
-      ]),
-      status
-    ]));
-
     var rs = el('p', { class: 'hint', role: 'status', text: '' });
     mainEl.appendChild(el('section', { class: 'setting' }, [
       el('h2', { text: 'Reset' }),
-      el('p', { text: 'Deletes all bookmarks, notes and progress on this device. Export first if unsure.' }),
+      el('p', { text: 'Deletes all bookmarks and reading progress on this device.' }),
       el('div', { class: 'row' }, [el('button', { type: 'button', text: 'Delete all my data', onclick: function () {
-        if (!window.confirm('Delete all notes, bookmarks and reading progress on this device?')) return;
+        if (!window.confirm('Delete all bookmarks and reading progress on this device?')) return;
         var s = state.settings;
         state = defaults(); state.settings = s; save(); rs.textContent = 'All data deleted.';
       } })]), rs
