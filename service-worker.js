@@ -43,10 +43,17 @@ self.addEventListener('fetch', function (event) {
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // external source links are not cached
+  // Network first (always the newest files when online), cache as the offline fallback.
   event.respondWith(
-    caches.match(req, { ignoreSearch: true }).then(function (hit) {
-      if (hit) return hit;
-      return fetch(req).catch(function () {
+    fetch(req).then(function (res) {
+      if (res && res.ok) {
+        var copy = res.clone();
+        caches.open(CACHE_NAME).then(function (cache) { cache.put(req, copy); });
+      }
+      return res;
+    }).catch(function () {
+      return caches.match(req, { ignoreSearch: true }).then(function (hit) {
+        if (hit) return hit;
         if (req.mode === 'navigate') return caches.match('index.html');
         return new Response('Offline', { status: 503, statusText: 'Offline' });
       });

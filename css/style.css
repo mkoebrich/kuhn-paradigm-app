@@ -148,3 +148,6 @@ textarea {
 /* Key concepts page */
 .concept-list h2.group { font-size: 1.1rem; margin: 1.4rem 0 0.6rem; color: var(--acc); }
 .concept-list h2.group:first-child { margin-top: 0.4rem; }
+
+.pager:empty { display: none; }
+body.no-pager { padding-bottom: calc(1.5rem + env(safe-area-inset-bottom)); }

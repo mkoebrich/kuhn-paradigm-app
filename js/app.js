@@ -129,6 +129,8 @@
   /* ---------- pager ---------- */
   function pager(prev, next, mid) {
     pagerEl.textContent = '';
+    document.body.classList.toggle('no-pager', !prev && !next);
+    if (!prev && !next) return;
     function btn(spec, fallbackText) {
       if (!spec) return el('span', { class: 'btn', 'aria-disabled': 'true', text: fallbackText });
       return el('a', { class: 'btn', href: spec.href, text: spec.text, 'aria-label': spec.aria });
@@ -366,12 +368,16 @@
       el('p', { text: 'Kuhn Paradigm · version ' + (typeof APP_VERSION !== 'undefined' ? APP_VERSION : '?') })
     ]));
 
-    pager({ href: '#/', text: '← Back', aria: 'Back to contents' }, { href: chapterHash(continueId()), text: 'Next →', aria: 'Continue reading' }, null);
+    pager(null, null, null);
   }
 
   /* ---------- service worker ---------- */
   function registerSW() {
     if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+      var hadController = !!navigator.serviceWorker.controller, reloaded = false;
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (hadController && !reloaded) { reloaded = true; location.reload(); }  // a new version took over: show it now
+      });
       navigator.serviceWorker.register('service-worker.js').catch(function () { /* offline cache optional */ });
     }
   }
